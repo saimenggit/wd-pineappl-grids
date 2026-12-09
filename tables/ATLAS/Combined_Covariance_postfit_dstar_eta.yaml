@@ -1,0 +1,311 @@
+dependent_variables:
+- header: {name: COV, units: 'pb$^{2}$'}
+  qualifiers:
+  - {name: SQRT(s), units: GeV, value: 13000}
+  - {name: LUMINOSITY, units: 'fb$^{-1}$', value: 139}
+  values:
+  - {value: 0.273}
+  - {value: 0.145}
+  - {value: 0.0992}
+  - {value: 0.116}
+  - {value: 0.0778}
+  - {value: 0.197}
+  - {value: 0.154}
+  - {value: 0.0898}
+  - {value: 0.109}
+  - {value: 0.0733}
+  - {value: 0.145}
+  - {value: 0.323}
+  - {value: 0.268}
+  - {value: 0.172}
+  - {value: 0.139}
+  - {value: 0.161}
+  - {value: 0.261}
+  - {value: 0.255}
+  - {value: 0.156}
+  - {value: 0.129}
+  - {value: 0.0992}
+  - {value: 0.268}
+  - {value: 0.458}
+  - {value: 0.187}
+  - {value: 0.179}
+  - {value: 0.107}
+  - {value: 0.281}
+  - {value: 0.359}
+  - {value: 0.174}
+  - {value: 0.166}
+  - {value: 0.116}
+  - {value: 0.172}
+  - {value: 0.187}
+  - {value: 0.212}
+  - {value: 0.1}
+  - {value: 0.131}
+  - {value: 0.176}
+  - {value: 0.18}
+  - {value: 0.129}
+  - {value: 0.0941}
+  - {value: 0.0778}
+  - {value: 0.139}
+  - {value: 0.179}
+  - {value: 0.1}
+  - {value: 0.177}
+  - {value: 0.0805}
+  - {value: 0.146}
+  - {value: 0.169}
+  - {value: 0.0951}
+  - {value: 0.0854}
+  - {value: 0.197}
+  - {value: 0.161}
+  - {value: 0.107}
+  - {value: 0.131}
+  - {value: 0.0805}
+  - {value: 0.296}
+  - {value: 0.17}
+  - {value: 0.105}
+  - {value: 0.118}
+  - {value: 0.0782}
+  - {value: 0.154}
+  - {value: 0.261}
+  - {value: 0.281}
+  - {value: 0.176}
+  - {value: 0.146}
+  - {value: 0.17}
+  - {value: 0.352}
+  - {value: 0.267}
+  - {value: 0.164}
+  - {value: 0.138}
+  - {value: 0.0898}
+  - {value: 0.255}
+  - {value: 0.359}
+  - {value: 0.18}
+  - {value: 0.169}
+  - {value: 0.105}
+  - {value: 0.267}
+  - {value: 0.423}
+  - {value: 0.167}
+  - {value: 0.156}
+  - {value: 0.109}
+  - {value: 0.156}
+  - {value: 0.174}
+  - {value: 0.129}
+  - {value: 0.0951}
+  - {value: 0.118}
+  - {value: 0.164}
+  - {value: 0.167}
+  - {value: 0.192}
+  - {value: 0.0875}
+  - {value: 0.0733}
+  - {value: 0.129}
+  - {value: 0.166}
+  - {value: 0.0941}
+  - {value: 0.0854}
+  - {value: 0.0782}
+  - {value: 0.138}
+  - {value: 0.156}
+  - {value: 0.0875}
+  - {value: 0.168}
+independent_variables:
+- header: {name: bin1}
+  values:
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{+} bin 5'}
+- header: {name: bin2}
+  values:
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}
+  - {value: 'W^{-} bin 1'}
+  - {value: 'W^{-} bin 2'}
+  - {value: 'W^{-} bin 3'}
+  - {value: 'W^{-} bin 4'}
+  - {value: 'W^{-} bin 5'}
+  - {value: 'W^{+} bin 1'}
+  - {value: 'W^{+} bin 2'}
+  - {value: 'W^{+} bin 3'}
+  - {value: 'W^{+} bin 4'}
+  - {value: 'W^{+} bin 5'}

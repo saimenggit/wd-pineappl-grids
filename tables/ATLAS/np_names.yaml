@@ -1,0 +1,955 @@
+dependent_variables:
+- header: {name: Description}
+  qualifiers:
+  - {name: LUMINOSITY, units: 'fb$^{-1}$', value: 139}
+  - {name: SQRT(S), units: GeV, value: 13000}
+  values:
+  - {value: D+ to non-Kpipi Branching Ratio Unc.}
+  - {value: D+ to Kpipi Branching Ratio Unc.}
+  - {value: W+c(match) Norm. Unc. (D+ bin 1)}
+  - {value: W+c(match) Norm. Unc. (D+ bin 2)}
+  - {value: W+c(match) Norm. Unc. (D+ bin 3)}
+  - {value: W+c(match) Norm. Unc. (D+ bin 4)}
+  - {value: W+c(match) Norm. Unc. (D+ bin 5)}
+  - {value: 'Response Matrix Stat. D+ (W- 1, 1)'}
+  - {value: 'Response Matrix Stat. D+ (W- 2, 2)'}
+  - {value: 'Response Matrix Stat. D+ (W- 3, 3)'}
+  - {value: 'Response Matrix Stat. D+ (W- 4, 4)'}
+  - {value: 'Response Matrix Stat. D+ (W- 5, 5)'}
+  - {value: 'Response Matrix Stat. D+ (W+ 1, 1)'}
+  - {value: 'Response Matrix Stat. D+ (W+ 2, 2)'}
+  - {value: 'Response Matrix Stat. D+ (W+ 3, 3)'}
+  - {value: 'Response Matrix Stat. D+ (W+ 4, 4)'}
+  - {value: 'Response Matrix Stat. D+ (W+ 5, 5)'}
+  - {value: MM El. Fake Rate MET Variation (D+)}
+  - {value: MM El. Real Rate Modelling (D+)}
+  - {value: MM El. Real Rate Stat. (D+)}
+  - {value: W+D Shape Unc. (D+)}
+  - {value: W+c(mis-match) Norm Unc. (D+ bin 1)}
+  - {value: W+c(mis-match) Norm Unc. (D+ bin 2)}
+  - {value: W+c(mis-match) Norm Unc. (D+ bin 3)}
+  - {value: W+c(mis-match) Norm Unc. (D+ bin 4)}
+  - {value: W+c(mis-match) Norm Unc. (D+ bin 5)}
+  - {value: W+c(mis-match) Shape Unc. (D+ bin 1)}
+  - {value: W+c(mis-match) Shape Unc. (D+ bin 2)}
+  - {value: W+c(mis-match) Shape Unc. (D+ bin 4)}
+  - {value: W+c(mis-match) Shape Unc. (D+ bin 5)}
+  - {value: Other Norm. Unc. (D+ 0-tag)}
+  - {value: D- Peak Position}
+  - {value: D+ Peak Position}
+  - {value: D- Peak Resolution}
+  - {value: D+ Peak Resolution}
+  - {value: W+jets Bkg AlphaS Uncertainty (D+)}
+  - {value: W+jets Bkg PDF Uncertainty (D+)}
+  - {value: W+c Bkg Scale Uncertainty (D+)}
+  - {value: W+jets Bkg Scale Uncertainty (D+)}
+  - {value: Other Norm. Stat. D+ (W- eta3)}
+  - {value: W+c(match) Norm. Stat. D+ (W- eta1)}
+  - {value: W+c(match) Norm. Stat. D+ (W- eta2)}
+  - {value: W+c(match) Norm. Stat. D+ (W- eta4)}
+  - {value: W+c(match) Norm. Stat. D+ (W- eta5)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta1)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta2)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta3)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta4)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta5)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta1)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta2)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta3)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta5)}
+  - {value: W+jets Norm. Stat. D+ (W- eta1)}
+  - {value: W+jets Norm. Stat. D+ (W- eta2)}
+  - {value: W+jets Norm. Stat. D+ (W- eta3)}
+  - {value: W+jets Norm. Stat. D+ (W- eta4)}
+  - {value: W+jets Norm. Stat. D+ (W- eta5)}
+  - {value: W+jets Norm. Stat. D+ (W- eta1)}
+  - {value: W+jets Norm. Stat. D+ (W- eta2)}
+  - {value: W+jets Norm. Stat. D+ (W- eta3)}
+  - {value: W+jets Norm. Stat. D+ (W- eta4)}
+  - {value: W+jets Norm. Stat. D+ (W- eta5)}
+  - {value: W+c(match) Norm. Stat. D+ (W+ eta1)}
+  - {value: W+c(match) Norm. Stat. D+ (W+ eta2)}
+  - {value: W+c(match) Norm. Stat. D+ (W+ eta3)}
+  - {value: W+c(match) Norm. Stat. D+ (W+ eta4)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta1)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta2)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta3)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta4)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta5)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta1)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta2)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta4)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta5)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta1)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta2)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta3)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta4)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta5)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta1)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta2)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta3)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta4)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta5)}
+  - {value: W+jets Norm. Unc. (D+ bin 1)}
+  - {value: W+jets Norm. Unc. (D+ bin 3)}
+  - {value: W+jets Norm. Unc. (D+ bin 4)}
+  - {value: W+jets Norm. Unc. (D+ bin 5)}
+  - {value: D* to (Kpi)pi Branching Ratio Unc.}
+  - {value: W+c(match) Norm. Unc. (D* bin 1)}
+  - {value: W+c(match) Norm. Unc. (D* bin 2)}
+  - {value: W+c(match) Norm. Unc. (D* bin 3)}
+  - {value: W+c(match) Norm. Unc. (D* bin 4)}
+  - {value: W+c(match) Norm. Unc. (D* bin 5)}
+  - {value: 'Response Matrix Stat. D* (W- 1, 1)'}
+  - {value: 'Response Matrix Stat. D* (W- 2, 2)'}
+  - {value: 'Response Matrix Stat. D* (W- 3, 3)'}
+  - {value: 'Response Matrix Stat. D* (W- 4, 4)'}
+  - {value: 'Response Matrix Stat. D* (W- 5, 5)'}
+  - {value: 'Response Matrix Stat. D* (W+ 1, 1)'}
+  - {value: 'Response Matrix Stat. D* (W+ 2, 2)'}
+  - {value: 'Response Matrix Stat. D* (W+ 3, 3)'}
+  - {value: 'Response Matrix Stat. D* (W+ 4, 4)'}
+  - {value: 'Response Matrix Stat. D* (W+ 5, 5)'}
+  - {value: MM El. Fake Rate MET Variation (D*)}
+  - {value: MM El. Real Rate Modelling (D*)}
+  - {value: MM El. Real Rate Stat. (D*)}
+  - {value: W+c(mis-match) Norm Unc. (D* bin 1)}
+  - {value: W+c(mis-match) Norm Unc. (D* bin 2)}
+  - {value: W+c(mis-match) Norm Unc. (D* bin 3)}
+  - {value: W+c(mis-match) Norm Unc. (D* bin 4)}
+  - {value: W+c(mis-match) Norm Unc. (D* bin 5)}
+  - {value: W+c(mis-match) Shape. Unc. (D* bin 1)}
+  - {value: W+c(mis-match) Shape. Unc. (D* bin 2)}
+  - {value: W+c(mis-match) Shape. Unc. (D* bin 4)}
+  - {value: W+c(mis-match) Shape. Unc. (D* bin 5)}
+  - {value: Other Norm. Unc. (D* 0-tag)}
+  - {value: D*+ Peak Position (0.1 MeV)}
+  - {value: D*- Peak Resolution}
+  - {value: D*+ Peak Resolution}
+  - {value: W+c Bkg AlphaS Uncertainty (D*)}
+  - {value: W+jets Bkg PDF Uncertainty (D*)}
+  - {value: W+c Bkg PDF Uncertainty (D*)}
+  - {value: W+jets Bkg Scale Uncertainty (D*)}
+  - {value: W+c Bkg Scale Uncertainty (D*)}
+  - {value: Other Norm. Stat. D+ (W- eta3)}
+  - {value: W+c(match) Norm. Stat. D+ (W- eta1)}
+  - {value: W+c(match) Norm. Stat. D+ (W- eta2)}
+  - {value: W+c(match) Norm. Stat. D+ (W- eta4)}
+  - {value: W+c(match) Norm. Stat. D+ (W- eta5)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta1)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta2)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta3)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta4)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta5)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta1)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta2)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta3)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W- eta5)}
+  - {value: W+jets Norm. Stat. D+ (W- eta1)}
+  - {value: W+jets Norm. Stat. D+ (W- eta2)}
+  - {value: W+jets Norm. Stat. D+ (W- eta3)}
+  - {value: W+jets Norm. Stat. D+ (W- eta4)}
+  - {value: W+jets Norm. Stat. D+ (W- eta5)}
+  - {value: W+jets Norm. Stat. D+ (W- eta1)}
+  - {value: W+jets Norm. Stat. D+ (W- eta2)}
+  - {value: W+jets Norm. Stat. D+ (W- eta3)}
+  - {value: W+jets Norm. Stat. D+ (W- eta4)}
+  - {value: W+jets Norm. Stat. D+ (W- eta5)}
+  - {value: W+c(match) Norm. Stat. D+ (W+ eta1)}
+  - {value: W+c(match) Norm. Stat. D+ (W+ eta2)}
+  - {value: W+c(match) Norm. Stat. D+ (W+ eta3)}
+  - {value: W+c(match) Norm. Stat. D+ (W+ eta4)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta1)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta2)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta3)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta4)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta5)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta1)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta2)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta4)}
+  - {value: W+c(mis-match) Norm. Stat. D+ (W+ eta5)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta1)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta2)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta3)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta4)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta5)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta1)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta2)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta3)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta4)}
+  - {value: W+jets Norm. Stat. D+ (W+ eta5)}
+  - {value: W+jets Norm Unc. (D* bin 1)}
+  - {value: W+jets Norm Unc. (D* bin 3)}
+  - {value: W+jets Norm Unc. (D* bin 4)}
+  - {value: W+jets Norm Unc. (D* bin 5)}
+  - {value: W+jets Shape. Unc. (D* bin 2)}
+  - {value: W+jets Shape. Unc. (D* bin 3)}
+  - {value: Electron Resolution}
+  - {value: Electron Energy Resolution}
+  - {value: Electron ID Efficiency}
+  - {value: Electron Reco Efficiency}
+  - {value: Electron Trigger Efficiency}
+  - {value: Fiducial Efficiency AlphaS Variation}
+  - {value: Fiducial Efficiency PDF Variation}
+  - {value: Fiducial Efficiency Scale Variation}
+  - {value: Fiducial Efficiency MC Variation}
+  - {value: FTAG Efficinecy (b-jet NP 1)}
+  - {value: Jet Energy Scale NP 1}
+  - {value: Jet Intercalibration Modelling}
+  - {value: Jet Flavor Composition}
+  - {value: Jet Flavor Response}
+  - {value: Jet Energy Resolution Data vs MC}
+  - {value: Jet Energy Resolution NP 1}
+  - {value: Jet Energy Resolution NP 2}
+  - {value: Jet Energy Resolution NP 3}
+  - {value: Jet Energy Resolution NP 4}
+  - {value: Jet Energy Resolution NP 5}
+  - {value: Jet Energy Resolution NP 6}
+  - {value: Jet Energy Resolution NP 7 (rest term)}
+  - {value: Jet JVT Efficiency}
+  - {value: Jet Energy Scale PU Offset (Mu)}
+  - {value: Jet Energy Scale PU Offset (NPV)}
+  - {value: Jet Pileup Rho Topology}
+  - {value: Luminosity}
+  - {value: MET Soft Term Scale}
+  - {value: MET Soft Term Parallel Resolution}
+  - {value: MET Soft Term Perpendicular Resolution}
+  - {value: Muon Energy Resolution}
+  - {value: Muon Isolation Efficiency (Syst.)}
+  - {value: Muon Reco Efficiency (Syst.)}
+  - {value: Muon Trigger Efficiency (Syst.)}
+  - {value: Muon Sagitta Bias (Syst.)}
+  - {value: Charm Production Fraction NP 2}
+  - {value: Charm Production Fraction NP 3}
+  - {value: Pileup Reweighting}
+  - {value: Track d0 Resolution}
+  - {value: IBL Track Efficiency}
+  - {value: Overall Tracking Efficiency}
+  - {value: PP0 Track Efficiency}
+  - {value: Track z0 Resolution}
+  - {value: Top Bkg ISR Uncertainty}
+  - {value: Top Bkg Hard Scatter Variation}
+  - {value: Top Bkg Hard Shower Variation}
+  - {value: Uncorr_dplus_mu_Wminus_1}
+  - {value: Uncorr_dplus_mu_Wminus_2}
+  - {value: Uncorr_dplus_mu_Wminus_3}
+  - {value: Uncorr_dplus_mu_Wminus_4}
+  - {value: Uncorr_dplus_mu_Wminus_5}
+  - {value: Uncorr_dplus_mu_Wplus_1}
+  - {value: Uncorr_dplus_mu_Wplus_2}
+  - {value: Uncorr_dplus_mu_Wplus_3}
+  - {value: Uncorr_dplus_mu_Wplus_4}
+  - {value: Uncorr_dplus_mu_Wplus_5}
+  - {value: Uncorr_dstar_mu_Wminus_1}
+  - {value: Uncorr_dstar_mu_Wminus_2}
+  - {value: Uncorr_dstar_mu_Wminus_3}
+  - {value: Uncorr_dstar_mu_Wminus_4}
+  - {value: Uncorr_dstar_mu_Wminus_5}
+  - {value: Uncorr_dstar_mu_Wplus_1}
+  - {value: Uncorr_dstar_mu_Wplus_2}
+  - {value: Uncorr_dstar_mu_Wplus_3}
+  - {value: Uncorr_dstar_mu_Wplus_4}
+  - {value: Uncorr_dstar_mu_Wplus_5}
+  - {value: MC Stat. D+ (OS W- eta1 mass0)}
+  - {value: MC Stat. D+ (OS W- eta1 mass3)}
+  - {value: MC Stat. D+ (OS W- eta1 mass4)}
+  - {value: MC Stat. D+ (OS W- eta1 mass5)}
+  - {value: MC Stat. D+ (OS W- eta1 mass6)}
+  - {value: MC Stat. D+ (OS W- eta1 mass7)}
+  - {value: MC Stat. D+ (OS W- eta1 mass9)}
+  - {value: MC Stat. D+ (OS W- eta2 mass1)}
+  - {value: MC Stat. D+ (OS W- eta2 mass2)}
+  - {value: MC Stat. D+ (OS W- eta2 mass3)}
+  - {value: MC Stat. D+ (OS W- eta2 mass4)}
+  - {value: MC Stat. D+ (OS W- eta2 mass5)}
+  - {value: MC Stat. D+ (OS W- eta2 mass6)}
+  - {value: MC Stat. D+ (OS W- eta2 mass9)}
+  - {value: MC Stat. D+ (OS W- eta3 mass0)}
+  - {value: MC Stat. D+ (OS W- eta3 mass3)}
+  - {value: MC Stat. D+ (OS W- eta3 mass4)}
+  - {value: MC Stat. D+ (OS W- eta3 mass5)}
+  - {value: MC Stat. D+ (OS W- eta3 mass6)}
+  - {value: MC Stat. D+ (OS W- eta4 mass0)}
+  - {value: MC Stat. D+ (OS W- eta4 mass1)}
+  - {value: MC Stat. D+ (OS W- eta4 mass3)}
+  - {value: MC Stat. D+ (OS W- eta4 mass4)}
+  - {value: MC Stat. D+ (OS W- eta4 mass5)}
+  - {value: MC Stat. D+ (OS W- eta4 mass6)}
+  - {value: MC Stat. D+ (OS W- eta4 mass8)}
+  - {value: MC Stat. D+ (OS W- eta4 mass9)}
+  - {value: MC Stat. D+ (OS W- eta5 mass0)}
+  - {value: MC Stat. D+ (OS W- eta5 mass1)}
+  - {value: MC Stat. D+ (OS W- eta5 mass3)}
+  - {value: MC Stat. D+ (OS W- eta5 mass4)}
+  - {value: MC Stat. D+ (OS W- eta5 mass5)}
+  - {value: MC Stat. D+ (OS W- eta5 mass6)}
+  - {value: MC Stat. D+ (OS W- eta5 mass7)}
+  - {value: MC Stat. D+ (OS W- eta5 mass9)}
+  - {value: MC Stat. D* (OS W- eta1 mass0)}
+  - {value: MC Stat. D* (OS W- eta1 mass1)}
+  - {value: MC Stat. D* (OS W- eta1 mass2)}
+  - {value: MC Stat. D* (OS W- eta1 mass3)}
+  - {value: MC Stat. D* (OS W- eta1 mass4)}
+  - {value: MC Stat. D* (OS W- eta1 mass5)}
+  - {value: MC Stat. D* (OS W- eta2 mass12)}
+  - {value: MC Stat. D* (OS W- eta2 mass2)}
+  - {value: MC Stat. D* (OS W- eta2 mass3)}
+  - {value: MC Stat. D* (OS W- eta2 mass4)}
+  - {value: MC Stat. D* (OS W- eta2 mass5)}
+  - {value: MC Stat. D* (OS W- eta2 mass6)}
+  - {value: MC Stat. D* (OS W- eta3 mass2)}
+  - {value: MC Stat. D* (OS W- eta3 mass3)}
+  - {value: MC Stat. D* (OS W- eta3 mass4)}
+  - {value: MC Stat. D* (OS W- eta3 mass5)}
+  - {value: MC Stat. D* (OS W- eta4 mass0)}
+  - {value: MC Stat. D* (OS W- eta4 mass1)}
+  - {value: MC Stat. D* (OS W- eta4 mass12)}
+  - {value: MC Stat. D* (OS W- eta4 mass2)}
+  - {value: MC Stat. D* (OS W- eta4 mass3)}
+  - {value: MC Stat. D* (OS W- eta4 mass4)}
+  - {value: MC Stat. D* (OS W- eta4 mass5)}
+  - {value: MC Stat. D* (OS W- eta4 mass6)}
+  - {value: MC Stat. D* (OS W- eta4 mass7)}
+  - {value: MC Stat. D* (OS W- eta5 mass2)}
+  - {value: MC Stat. D* (OS W- eta5 mass3)}
+  - {value: MC Stat. D* (OS W- eta5 mass4)}
+  - {value: MC Stat. D* (OS W- eta5 mass5)}
+  - {value: MC Stat. D* (OS W- eta5 mass6)}
+  - {value: MC Stat. D* (OS W- eta5 mass9)}
+  - {value: MC Stat. D+ (OS W+ eta1 mass0)}
+  - {value: MC Stat. D+ (OS W+ eta1 mass1)}
+  - {value: MC Stat. D+ (OS W+ eta1 mass3)}
+  - {value: MC Stat. D+ (OS W+ eta1 mass4)}
+  - {value: MC Stat. D+ (OS W+ eta1 mass5)}
+  - {value: MC Stat. D+ (OS W+ eta1 mass6)}
+  - {value: MC Stat. D+ (OS W+ eta2 mass0)}
+  - {value: MC Stat. D+ (OS W+ eta2 mass1)}
+  - {value: MC Stat. D+ (OS W+ eta2 mass2)}
+  - {value: MC Stat. D+ (OS W+ eta2 mass3)}
+  - {value: MC Stat. D+ (OS W+ eta2 mass4)}
+  - {value: MC Stat. D+ (OS W+ eta2 mass5)}
+  - {value: MC Stat. D+ (OS W+ eta2 mass6)}
+  - {value: MC Stat. D+ (OS W+ eta2 mass9)}
+  - {value: MC Stat. D+ (OS W+ eta3 mass3)}
+  - {value: MC Stat. D+ (OS W+ eta3 mass4)}
+  - {value: MC Stat. D+ (OS W+ eta3 mass5)}
+  - {value: MC Stat. D+ (OS W+ eta3 mass9)}
+  - {value: MC Stat. D+ (OS W+ eta4 mass0)}
+  - {value: MC Stat. D+ (OS W+ eta4 mass1)}
+  - {value: MC Stat. D+ (OS W+ eta4 mass2)}
+  - {value: MC Stat. D+ (OS W+ eta4 mass3)}
+  - {value: MC Stat. D+ (OS W+ eta4 mass4)}
+  - {value: MC Stat. D+ (OS W+ eta4 mass5)}
+  - {value: MC Stat. D+ (OS W+ eta4 mass6)}
+  - {value: MC Stat. D+ (OS W+ eta4 mass9)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass0)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass1)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass2)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass3)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass4)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass5)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass6)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass7)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass8)}
+  - {value: MC Stat. D+ (OS W+ eta5 mass9)}
+  - {value: MC Stat. D* (OS W+ eta1 mass0)}
+  - {value: MC Stat. D* (OS W+ eta1 mass2)}
+  - {value: MC Stat. D* (OS W+ eta1 mass3)}
+  - {value: MC Stat. D* (OS W+ eta1 mass4)}
+  - {value: MC Stat. D* (OS W+ eta1 mass5)}
+  - {value: MC Stat. D* (OS W+ eta1 mass6)}
+  - {value: MC Stat. D* (OS W+ eta2 mass3)}
+  - {value: MC Stat. D* (OS W+ eta2 mass4)}
+  - {value: MC Stat. D* (OS W+ eta2 mass5)}
+  - {value: MC Stat. D* (OS W+ eta2 mass6)}
+  - {value: MC Stat. D* (OS W+ eta3 mass3)}
+  - {value: MC Stat. D* (OS W+ eta3 mass4)}
+  - {value: MC Stat. D* (OS W+ eta3 mass5)}
+  - {value: MC Stat. D* (OS W+ eta4 mass0)}
+  - {value: MC Stat. D* (OS W+ eta4 mass1)}
+  - {value: MC Stat. D* (OS W+ eta4 mass12)}
+  - {value: MC Stat. D* (OS W+ eta4 mass2)}
+  - {value: MC Stat. D* (OS W+ eta4 mass3)}
+  - {value: MC Stat. D* (OS W+ eta4 mass4)}
+  - {value: MC Stat. D* (OS W+ eta4 mass5)}
+  - {value: MC Stat. D* (OS W+ eta4 mass6)}
+  - {value: MC Stat. D* (OS W+ eta5 mass2)}
+  - {value: MC Stat. D* (OS W+ eta5 mass3)}
+  - {value: MC Stat. D* (OS W+ eta5 mass4)}
+  - {value: MC Stat. D* (OS W+ eta5 mass5)}
+  - {value: MC Stat. D* (OS W+ eta5 mass6)}
+  - {value: MC Stat. D* (OS W+ eta5 mass9)}
+  - {value: MC Stat. D+ (SS W- eta1 mass0)}
+  - {value: MC Stat. D+ (SS W- eta1 mass1)}
+  - {value: MC Stat. D+ (SS W- eta1 mass3)}
+  - {value: MC Stat. D+ (SS W- eta1 mass4)}
+  - {value: MC Stat. D+ (SS W- eta1 mass5)}
+  - {value: MC Stat. D+ (SS W- eta2 mass0)}
+  - {value: MC Stat. D+ (SS W- eta2 mass1)}
+  - {value: MC Stat. D+ (SS W- eta2 mass2)}
+  - {value: MC Stat. D+ (SS W- eta2 mass4)}
+  - {value: MC Stat. D+ (SS W- eta2 mass5)}
+  - {value: MC Stat. D+ (SS W- eta2 mass9)}
+  - {value: MC Stat. D+ (SS W- eta3 mass0)}
+  - {value: MC Stat. D+ (SS W- eta3 mass3)}
+  - {value: MC Stat. D+ (SS W- eta3 mass4)}
+  - {value: MC Stat. D+ (SS W- eta3 mass5)}
+  - {value: MC Stat. D+ (SS W- eta3 mass6)}
+  - {value: MC Stat. D+ (SS W- eta4 mass0)}
+  - {value: MC Stat. D+ (SS W- eta4 mass3)}
+  - {value: MC Stat. D+ (SS W- eta4 mass4)}
+  - {value: MC Stat. D+ (SS W- eta4 mass5)}
+  - {value: MC Stat. D+ (SS W- eta4 mass6)}
+  - {value: MC Stat. D+ (SS W- eta4 mass9)}
+  - {value: MC Stat. D+ (SS W- eta5 mass0)}
+  - {value: MC Stat. D+ (SS W- eta5 mass1)}
+  - {value: MC Stat. D+ (SS W- eta5 mass3)}
+  - {value: MC Stat. D+ (SS W- eta5 mass4)}
+  - {value: MC Stat. D+ (SS W- eta5 mass5)}
+  - {value: MC Stat. D+ (SS W- eta5 mass7)}
+  - {value: MC Stat. D* (SS W- eta1 mass0)}
+  - {value: MC Stat. D* (SS W- eta1 mass3)}
+  - {value: MC Stat. D* (SS W- eta1 mass4)}
+  - {value: MC Stat. D* (SS W- eta1 mass5)}
+  - {value: MC Stat. D* (SS W- eta2 mass3)}
+  - {value: MC Stat. D* (SS W- eta2 mass4)}
+  - {value: MC Stat. D* (SS W- eta2 mass5)}
+  - {value: MC Stat. D* (SS W- eta3 mass3)}
+  - {value: MC Stat. D* (SS W- eta3 mass4)}
+  - {value: MC Stat. D* (SS W- eta3 mass5)}
+  - {value: MC Stat. D* (SS W- eta4 mass12)}
+  - {value: MC Stat. D* (SS W- eta4 mass3)}
+  - {value: MC Stat. D* (SS W- eta4 mass4)}
+  - {value: MC Stat. D* (SS W- eta4 mass5)}
+  - {value: MC Stat. D* (SS W- eta4 mass6)}
+  - {value: MC Stat. D* (SS W- eta5 mass2)}
+  - {value: MC Stat. D* (SS W- eta5 mass3)}
+  - {value: MC Stat. D* (SS W- eta5 mass4)}
+  - {value: MC Stat. D* (SS W- eta5 mass5)}
+  - {value: MC Stat. D* (SS W- eta5 mass6)}
+  - {value: MC Stat. D* (SS W- eta5 mass9)}
+  - {value: MC Stat. D+ (SS W+ eta1 mass0)}
+  - {value: MC Stat. D+ (SS W+ eta1 mass1)}
+  - {value: MC Stat. D+ (SS W+ eta1 mass3)}
+  - {value: MC Stat. D+ (SS W+ eta1 mass4)}
+  - {value: MC Stat. D+ (SS W+ eta1 mass5)}
+  - {value: MC Stat. D+ (SS W+ eta2 mass0)}
+  - {value: MC Stat. D+ (SS W+ eta2 mass2)}
+  - {value: MC Stat. D+ (SS W+ eta2 mass4)}
+  - {value: MC Stat. D+ (SS W+ eta2 mass5)}
+  - {value: MC Stat. D+ (SS W+ eta2 mass9)}
+  - {value: MC Stat. D+ (SS W+ eta3 mass3)}
+  - {value: MC Stat. D+ (SS W+ eta3 mass4)}
+  - {value: MC Stat. D+ (SS W+ eta3 mass5)}
+  - {value: MC Stat. D+ (SS W+ eta4 mass0)}
+  - {value: MC Stat. D+ (SS W+ eta4 mass1)}
+  - {value: MC Stat. D+ (SS W+ eta4 mass3)}
+  - {value: MC Stat. D+ (SS W+ eta4 mass4)}
+  - {value: MC Stat. D+ (SS W+ eta4 mass5)}
+  - {value: MC Stat. D+ (SS W+ eta4 mass6)}
+  - {value: MC Stat. D+ (SS W+ eta4 mass9)}
+  - {value: MC Stat. D+ (SS W+ eta5 mass0)}
+  - {value: MC Stat. D+ (SS W+ eta5 mass3)}
+  - {value: MC Stat. D+ (SS W+ eta5 mass4)}
+  - {value: MC Stat. D+ (SS W+ eta5 mass5)}
+  - {value: MC Stat. D+ (SS W+ eta5 mass6)}
+  - {value: MC Stat. D+ (SS W+ eta5 mass7)}
+  - {value: MC Stat. D+ (SS W+ eta5 mass8)}
+  - {value: MC Stat. D+ (SS W+ eta5 mass9)}
+  - {value: MC Stat. D* (SS W+ eta1 mass3)}
+  - {value: MC Stat. D* (SS W+ eta1 mass4)}
+  - {value: MC Stat. D* (SS W+ eta1 mass5)}
+  - {value: MC Stat. D* (SS W+ eta1 mass6)}
+  - {value: MC Stat. D* (SS W+ eta2 mass3)}
+  - {value: MC Stat. D* (SS W+ eta2 mass4)}
+  - {value: MC Stat. D* (SS W+ eta2 mass5)}
+  - {value: MC Stat. D* (SS W+ eta2 mass6)}
+  - {value: MC Stat. D* (SS W+ eta3 mass3)}
+  - {value: MC Stat. D* (SS W+ eta3 mass4)}
+  - {value: MC Stat. D* (SS W+ eta3 mass5)}
+  - {value: MC Stat. D* (SS W+ eta4 mass12)}
+  - {value: MC Stat. D* (SS W+ eta4 mass3)}
+  - {value: MC Stat. D* (SS W+ eta4 mass4)}
+  - {value: MC Stat. D* (SS W+ eta4 mass5)}
+  - {value: MC Stat. D* (SS W+ eta5 mass3)}
+  - {value: MC Stat. D* (SS W+ eta5 mass4)}
+  - {value: MC Stat. D* (SS W+ eta5 mass5)}
+  - {value: MC Stat. D* (SS W+ eta5 mass6)}
+  - {value: MC Stat. D* (SS W+ eta5 mass9)}
+  - {value: Normalization Factor for Top}
+independent_variables:
+- header: {name: NP Name}
+  values:
+  - {value: DPLUS_BR_BKG}
+  - {value: DPLUS_BR_SIG}
+  - {value: DPLUS_CharmNorm_0tag_bin1}
+  - {value: DPLUS_CharmNorm_0tag_bin2}
+  - {value: DPLUS_CharmNorm_0tag_bin3}
+  - {value: DPLUS_CharmNorm_0tag_bin4}
+  - {value: DPLUS_CharmNorm_0tag_bin5}
+  - {value: DPLUS_MC_Stat_Fid_Eff_minus_1_1}
+  - {value: DPLUS_MC_Stat_Fid_Eff_minus_2_2}
+  - {value: DPLUS_MC_Stat_Fid_Eff_minus_3_3}
+  - {value: DPLUS_MC_Stat_Fid_Eff_minus_4_4}
+  - {value: DPLUS_MC_Stat_Fid_Eff_minus_5_5}
+  - {value: DPLUS_MC_Stat_Fid_Eff_plus_1_1}
+  - {value: DPLUS_MC_Stat_Fid_Eff_plus_2_2}
+  - {value: DPLUS_MC_Stat_Fid_Eff_plus_3_3}
+  - {value: DPLUS_MC_Stat_Fid_Eff_plus_4_4}
+  - {value: DPLUS_MC_Stat_Fid_Eff_plus_5_5}
+  - {value: DPLUS_MM_EL_FR_MET_Var}
+  - {value: DPLUS_MM_EL_RR_MadGraph_Var}
+  - {value: DPLUS_MM_EL_RR_STAT}
+  - {value: DPLUS_Matched_Sherpa_MG_2P}
+  - {value: DPLUS_MisMatchNorm_0tag_bin1}
+  - {value: DPLUS_MisMatchNorm_0tag_bin2}
+  - {value: DPLUS_MisMatchNorm_0tag_bin3}
+  - {value: DPLUS_MisMatchNorm_0tag_bin4}
+  - {value: DPLUS_MisMatchNorm_0tag_bin5}
+  - {value: DPLUS_MisMatch_Sh_MG_2P_bin1}
+  - {value: DPLUS_MisMatch_Sh_MG_2P_bin2}
+  - {value: DPLUS_MisMatch_Sh_MG_2P_bin4}
+  - {value: DPLUS_MisMatch_Sh_MG_2P_bin5}
+  - {value: DPLUS_OtherNorm_0tag}
+  - {value: DPLUS_PEAK_POSITION_MINUS}
+  - {value: DPLUS_PEAK_POSITION_PLUS}
+  - {value: DPLUS_PEAK_RESOLUTION_MINUS}
+  - {value: DPLUS_PEAK_RESOLUTION_PLUS}
+  - {value: DPLUS_SHERPA2211_AS_WJETS}
+  - {value: DPLUS_SHERPA2211_PDF_WJETS}
+  - {value: DPLUS_SHERPA2211_QCD_WCHARM}
+  - {value: DPLUS_SHERPA2211_QCD_WJETS}
+  - {value: DPLUS_Stat_minus_DibosonZjets_0tag_SS_eta_bin3}
+  - {value: DPLUS_Stat_minus_WCharm_0tag_OS_eta_bin1}
+  - {value: DPLUS_Stat_minus_WCharm_0tag_OS_eta_bin2}
+  - {value: DPLUS_Stat_minus_WCharm_0tag_OS_eta_bin4}
+  - {value: DPLUS_Stat_minus_WCharm_0tag_OS_eta_bin5}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_OS_eta_bin1}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_OS_eta_bin2}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_OS_eta_bin3}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_OS_eta_bin4}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_OS_eta_bin5}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_SS_eta_bin1}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_SS_eta_bin2}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_SS_eta_bin3}
+  - {value: DPLUS_Stat_minus_WMisMatched_0tag_SS_eta_bin5}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_OS_eta_bin1}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_OS_eta_bin2}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_OS_eta_bin3}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_OS_eta_bin4}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_OS_eta_bin5}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_SS_eta_bin1}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_SS_eta_bin2}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_SS_eta_bin3}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_SS_eta_bin4}
+  - {value: DPLUS_Stat_minus_Wjets_0tag_SS_eta_bin5}
+  - {value: DPLUS_Stat_plus_WCharm_0tag_OS_eta_bin1}
+  - {value: DPLUS_Stat_plus_WCharm_0tag_OS_eta_bin2}
+  - {value: DPLUS_Stat_plus_WCharm_0tag_OS_eta_bin3}
+  - {value: DPLUS_Stat_plus_WCharm_0tag_OS_eta_bin4}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_OS_eta_bin1}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_OS_eta_bin2}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_OS_eta_bin3}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_OS_eta_bin4}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_OS_eta_bin5}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_SS_eta_bin1}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_SS_eta_bin2}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_SS_eta_bin4}
+  - {value: DPLUS_Stat_plus_WMisMatched_0tag_SS_eta_bin5}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_OS_eta_bin1}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_OS_eta_bin2}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_OS_eta_bin3}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_OS_eta_bin4}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_OS_eta_bin5}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_SS_eta_bin1}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_SS_eta_bin2}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_SS_eta_bin3}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_SS_eta_bin4}
+  - {value: DPLUS_Stat_plus_Wjets_0tag_SS_eta_bin5}
+  - {value: DPLUS_WjetsNorm_0tag_bin1}
+  - {value: DPLUS_WjetsNorm_0tag_bin3}
+  - {value: DPLUS_WjetsNorm_0tag_bin4}
+  - {value: DPLUS_WjetsNorm_0tag_bin5}
+  - {value: DSTAR_BR_SIG}
+  - {value: DSTAR_CharmNorm_0tag_bin1}
+  - {value: DSTAR_CharmNorm_0tag_bin2}
+  - {value: DSTAR_CharmNorm_0tag_bin3}
+  - {value: DSTAR_CharmNorm_0tag_bin4}
+  - {value: DSTAR_CharmNorm_0tag_bin5}
+  - {value: DSTAR_MC_Stat_Fid_Eff_minus_1_1}
+  - {value: DSTAR_MC_Stat_Fid_Eff_minus_2_2}
+  - {value: DSTAR_MC_Stat_Fid_Eff_minus_3_3}
+  - {value: DSTAR_MC_Stat_Fid_Eff_minus_4_4}
+  - {value: DSTAR_MC_Stat_Fid_Eff_minus_5_5}
+  - {value: DSTAR_MC_Stat_Fid_Eff_plus_1_1}
+  - {value: DSTAR_MC_Stat_Fid_Eff_plus_2_2}
+  - {value: DSTAR_MC_Stat_Fid_Eff_plus_3_3}
+  - {value: DSTAR_MC_Stat_Fid_Eff_plus_4_4}
+  - {value: DSTAR_MC_Stat_Fid_Eff_plus_5_5}
+  - {value: DSTAR_MM_EL_FR_MET_Var}
+  - {value: DSTAR_MM_EL_RR_MadGraph_Var}
+  - {value: DSTAR_MM_EL_RR_STAT}
+  - {value: DSTAR_MisMatchNorm_0tag_bin1}
+  - {value: DSTAR_MisMatchNorm_0tag_bin2}
+  - {value: DSTAR_MisMatchNorm_0tag_bin3}
+  - {value: DSTAR_MisMatchNorm_0tag_bin4}
+  - {value: DSTAR_MisMatchNorm_0tag_bin5}
+  - {value: DSTAR_MisMatched_Sherpa_MG_2P_bin1}
+  - {value: DSTAR_MisMatched_Sherpa_MG_2P_bin2}
+  - {value: DSTAR_MisMatched_Sherpa_MG_2P_bin4}
+  - {value: DSTAR_MisMatched_Sherpa_MG_2P_bin5}
+  - {value: DSTAR_OtherNorm_0tag}
+  - {value: DSTAR_PEAK_POSITION_ADHOC_PLUS}
+  - {value: DSTAR_PEAK_RESOLUTION_MINUS}
+  - {value: DSTAR_PEAK_RESOLUTION_PLUS}
+  - {value: DSTAR_SHERPA2211_AS_WPLUSC}
+  - {value: DSTAR_SHERPA2211_PDF_WJETS}
+  - {value: DSTAR_SHERPA2211_PDF_WPLUSC}
+  - {value: DSTAR_SHERPA2211_QCD_WJETS}
+  - {value: DSTAR_SHERPA2211_QCD_WPLUSC}
+  - {value: DSTAR_Stat_minus_DibosonZjets_0tag_SS_eta_bin3}
+  - {value: DSTAR_Stat_minus_WCharm_0tag_OS_eta_bin1}
+  - {value: DSTAR_Stat_minus_WCharm_0tag_OS_eta_bin2}
+  - {value: DSTAR_Stat_minus_WCharm_0tag_OS_eta_bin4}
+  - {value: DSTAR_Stat_minus_WCharm_0tag_OS_eta_bin5}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_OS_eta_bin1}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_OS_eta_bin2}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_OS_eta_bin3}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_OS_eta_bin4}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_OS_eta_bin5}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_SS_eta_bin1}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_SS_eta_bin2}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_SS_eta_bin3}
+  - {value: DSTAR_Stat_minus_WMisMatched_0tag_SS_eta_bin5}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_OS_eta_bin1}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_OS_eta_bin2}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_OS_eta_bin3}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_OS_eta_bin4}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_OS_eta_bin5}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_SS_eta_bin1}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_SS_eta_bin2}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_SS_eta_bin3}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_SS_eta_bin4}
+  - {value: DSTAR_Stat_minus_Wjets_0tag_SS_eta_bin5}
+  - {value: DSTAR_Stat_plus_WCharm_0tag_OS_eta_bin1}
+  - {value: DSTAR_Stat_plus_WCharm_0tag_OS_eta_bin2}
+  - {value: DSTAR_Stat_plus_WCharm_0tag_OS_eta_bin3}
+  - {value: DSTAR_Stat_plus_WCharm_0tag_OS_eta_bin4}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_OS_eta_bin1}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_OS_eta_bin2}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_OS_eta_bin3}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_OS_eta_bin4}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_OS_eta_bin5}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_SS_eta_bin1}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_SS_eta_bin2}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_SS_eta_bin4}
+  - {value: DSTAR_Stat_plus_WMisMatched_0tag_SS_eta_bin5}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_OS_eta_bin1}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_OS_eta_bin2}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_OS_eta_bin3}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_OS_eta_bin4}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_OS_eta_bin5}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_SS_eta_bin1}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_SS_eta_bin2}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_SS_eta_bin3}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_SS_eta_bin4}
+  - {value: DSTAR_Stat_plus_Wjets_0tag_SS_eta_bin5}
+  - {value: DSTAR_WjetsNorm_0tag_bin1}
+  - {value: DSTAR_WjetsNorm_0tag_bin3}
+  - {value: DSTAR_WjetsNorm_0tag_bin4}
+  - {value: DSTAR_WjetsNorm_0tag_bin5}
+  - {value: DSTAR_Wjets_MG_Sherpa_2P_bin2}
+  - {value: DSTAR_Wjets_MG_Sherpa_2P_bin3}
+  - {value: EG_RESOLUTION_ALL}
+  - {value: EG_SCALE_ALL}
+  - {value: EL_EFF_ID_TOTAL_1NPCOR_PLUS_UNCOR}
+  - {value: EL_EFF_Reco_TOTAL_1NPCOR_PLUS_UNCOR}
+  - {value: EL_EFF_Trigger_TOTAL_1NPCOR_PLUS_UNCOR}
+  - {value: FID_EFF_AS}
+  - {value: FID_EFF_PDF}
+  - {value: FID_EFF_QCD}
+  - {value: FID_EFF_WPLUSD_MG}
+  - {value: FT_EFF_Eigen_B_0}
+  - {value: JET_EffectiveNP_1}
+  - {value: JET_EtaIntercalibration_Modelling}
+  - {value: JET_Flavor_Composition}
+  - {value: JET_Flavor_Response}
+  - {value: JET_JER_DataVsMC_MC16}
+  - {value: JET_JER_EffectiveNP_1}
+  - {value: JET_JER_EffectiveNP_2}
+  - {value: JET_JER_EffectiveNP_3}
+  - {value: JET_JER_EffectiveNP_4}
+  - {value: JET_JER_EffectiveNP_5}
+  - {value: JET_JER_EffectiveNP_6}
+  - {value: JET_JER_EffectiveNP_7restTerm}
+  - {value: JET_JvtEfficiency}
+  - {value: JET_Pileup_OffsetMu}
+  - {value: JET_Pileup_OffsetNPV}
+  - {value: JET_Pileup_RhoTopology}
+  - {value: Lumi}
+  - {value: MET_SoftTrk}
+  - {value: MET_SoftTrk_ResoPara}
+  - {value: MET_SoftTrk_ResoPerp}
+  - {value: MUON_CB}
+  - {value: MUON_EFF_ISO_SYS}
+  - {value: MUON_EFF_RECO_SYS}
+  - {value: MUON_EFF_TrigSystUncertainty}
+  - {value: MUON_SAGITTA_RESBIAS}
+  - {value: PROD_FRAC_EIG_2}
+  - {value: PROD_FRAC_EIG_3}
+  - {value: PRW_DATASF}
+  - {value: TRK_EFF_D0_MEAS}
+  - {value: TRK_EFF_IBL}
+  - {value: TRK_EFF_Overal}
+  - {value: TRK_EFF_PP0}
+  - {value: TRK_EFF_Z0_MEAS}
+  - {value: Top_GEN_isr}
+  - {value: Top_HS}
+  - {value: Top_Shower}
+  - {value: Uncorr_dplus_mu_Wminus_1}
+  - {value: Uncorr_dplus_mu_Wminus_2}
+  - {value: Uncorr_dplus_mu_Wminus_3}
+  - {value: Uncorr_dplus_mu_Wminus_4}
+  - {value: Uncorr_dplus_mu_Wminus_5}
+  - {value: Uncorr_dplus_mu_Wplus_1}
+  - {value: Uncorr_dplus_mu_Wplus_2}
+  - {value: Uncorr_dplus_mu_Wplus_3}
+  - {value: Uncorr_dplus_mu_Wplus_4}
+  - {value: Uncorr_dplus_mu_Wplus_5}
+  - {value: Uncorr_dstar_mu_Wminus_1}
+  - {value: Uncorr_dstar_mu_Wminus_2}
+  - {value: Uncorr_dstar_mu_Wminus_3}
+  - {value: Uncorr_dstar_mu_Wminus_4}
+  - {value: Uncorr_dstar_mu_Wminus_5}
+  - {value: Uncorr_dstar_mu_Wplus_1}
+  - {value: Uncorr_dstar_mu_Wplus_2}
+  - {value: Uncorr_dstar_mu_Wplus_3}
+  - {value: Uncorr_dstar_mu_Wplus_4}
+  - {value: Uncorr_dstar_mu_Wplus_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin1_bin_0}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin1_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin1_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin1_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin1_bin_6}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin1_bin_7}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin1_bin_9}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin2_bin_1}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin2_bin_2}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin2_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin2_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin2_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin2_bin_6}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin2_bin_9}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin3_bin_0}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin3_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin3_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin3_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin3_bin_6}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin4_bin_0}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin4_bin_1}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin4_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin4_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin4_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin4_bin_6}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin4_bin_8}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin4_bin_9}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin5_bin_0}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin5_bin_1}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin5_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin5_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin5_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin5_bin_6}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin5_bin_7}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dplus_eta_bin5_bin_9}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin1_bin_0}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin1_bin_1}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin1_bin_2}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin1_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin1_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin1_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin2_bin_12}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin2_bin_2}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin2_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin2_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin2_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin2_bin_6}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin3_bin_2}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin3_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin3_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin3_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_0}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_1}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_12}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_2}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_6}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin4_bin_7}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin5_bin_2}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin5_bin_3}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin5_bin_4}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin5_bin_5}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin5_bin_6}
+  - {value: gamma_stat_OS_lep_minus_0tag_Dstar_eta_bin5_bin_9}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin1_bin_0}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin1_bin_1}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin1_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin1_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin1_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin1_bin_6}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin2_bin_0}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin2_bin_1}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin2_bin_2}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin2_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin2_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin2_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin2_bin_6}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin2_bin_9}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin3_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin3_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin3_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin3_bin_9}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin4_bin_0}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin4_bin_1}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin4_bin_2}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin4_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin4_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin4_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin4_bin_6}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin4_bin_9}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_0}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_1}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_2}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_6}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_7}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_8}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dplus_eta_bin5_bin_9}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin1_bin_0}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin1_bin_2}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin1_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin1_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin1_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin1_bin_6}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin2_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin2_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin2_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin2_bin_6}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin3_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin3_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin3_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin4_bin_0}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin4_bin_1}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin4_bin_12}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin4_bin_2}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin4_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin4_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin4_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin4_bin_6}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin5_bin_2}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin5_bin_3}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin5_bin_4}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin5_bin_5}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin5_bin_6}
+  - {value: gamma_stat_OS_lep_plus_0tag_Dstar_eta_bin5_bin_9}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin1_bin_0}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin1_bin_1}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin1_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin1_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin1_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin2_bin_0}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin2_bin_1}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin2_bin_2}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin2_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin2_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin2_bin_9}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin3_bin_0}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin3_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin3_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin3_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin3_bin_6}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin4_bin_0}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin4_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin4_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin4_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin4_bin_6}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin4_bin_9}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin5_bin_0}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin5_bin_1}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin5_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin5_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin5_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dplus_eta_bin5_bin_7}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin1_bin_0}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin1_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin1_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin1_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin2_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin2_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin2_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin3_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin3_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin3_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin4_bin_12}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin4_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin4_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin4_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin4_bin_6}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin5_bin_2}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin5_bin_3}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin5_bin_4}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin5_bin_5}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin5_bin_6}
+  - {value: gamma_stat_SS_lep_minus_0tag_Dstar_eta_bin5_bin_9}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin1_bin_0}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin1_bin_1}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin1_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin1_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin1_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin2_bin_0}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin2_bin_2}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin2_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin2_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin2_bin_9}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin3_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin3_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin3_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin4_bin_0}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin4_bin_1}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin4_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin4_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin4_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin4_bin_6}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin4_bin_9}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin5_bin_0}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin5_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin5_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin5_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin5_bin_6}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin5_bin_7}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin5_bin_8}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dplus_eta_bin5_bin_9}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin1_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin1_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin1_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin1_bin_6}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin2_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin2_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin2_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin2_bin_6}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin3_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin3_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin3_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin4_bin_12}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin4_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin4_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin4_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin5_bin_3}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin5_bin_4}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin5_bin_5}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin5_bin_6}
+  - {value: gamma_stat_SS_lep_plus_0tag_Dstar_eta_bin5_bin_9}
+  - {value: mu_Top}

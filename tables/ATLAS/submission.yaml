@@ -1,0 +1,411 @@
+additional_resources:
+- {description: web page with auxiliary material, location: 'https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2019-22/'}
+comment: The production of a $W$ boson in association with a single charm quark is
+  studied using 140 $\mathrm{fb}^{-1}$ of $\sqrt{s} = 13\,\mathrm{TeV}$ proton-proton
+  collision data collected with the ATLAS detector at the Large Hadron Collider. The
+  charm quark is tagged by a charmed hadron, reconstructed with a secondary-vertex
+  fit. The $W$ boson is reconstructed from an electron/muon decay and the missing
+  transverse momentum. The mesons reconstructed are $D^{\pm} \to K^\mp \pi^\pm \pi^\pm$
+  and $D^{*\pm} \to D^{0} \pi^\pm \to (K^\mp \pi^\pm) \pi^\pm$, where $p_{\text{T}}(e,
+  \mu) > 30\,\mathrm{GeV}$, $|\eta(e, \mu)| < 2.5$, $p_{\text{T}}(D) > 8\,\mathrm{GeV}$,
+  and $|\eta(D)| < 2.2$. The integrated and normalized differential cross-sections
+  as a function of the pseudorapidity of the lepton from the $W$ boson decay, and
+  of the transverse momentum of the meson, are extracted from the data using a profile
+  likelihood fit. The measured fiducial cross-sections are $\sigma^{\mathrm{OS-SS}}_{\mathrm{fid}}(W^{-}{+}D^{+})
+  = 50.2\pm0.2\,\mathrm{(stat.)}\,^{+2.4}_{-2.3}\,\mathrm{(syst.)}\,\mathrm{pb}$,
+  $\sigma^{\mathrm{OS-SS}}_{\mathrm{fid}}(W^{+}{+}D^{-}) = 48.5\pm0.2\,\mathrm{(stat.)}\,^{+2.3}_{-2.2}\,\mathrm{(syst.)}\,\mathrm{pb}$,
+  $\sigma^{\mathrm{OS-SS}}_{\mathrm{fid}}(W^{-}{+}D^{*+}) = 51.1\pm0.4\,\mathrm{(stat.)}\,^{+1.9}_{-1.8}\,\mathrm{(syst.)}\,\mathrm{pb}$,
+  and $\sigma^{\mathrm{OS-SS}}_{\mathrm{fid}}(W^{+}{+}D^{*-}) = 50.0\pm0.4\,\mathrm{(stat.)}\,^{+1.9}_{-1.8}\,\mathrm{(syst.)}\,\mathrm{pb}$.
+  Results are compared with the predictions of next-to-leading-order quantum chromodynamics
+  calculations performed using state-of-the-art parton distribution functions. The
+  ratio of charm to anti-charm production cross-sections is studied to probe the $s$-$\bar{s}$
+  quark asymmetry and is found to be $R_c^\pm = 0.971\pm0.006\,\mathrm{(stat.)}\pm0.011\,\mathrm{(syst.)}$.
+hepdata_doi: 10.17182/hepdata.136060.v1
+---
+data_file: summary_table.yaml
+description: Measured fiducial cross-sections times the single-lepton-flavor W boson
+  branching ratio.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [SIG]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 11, Page 34 of preprint
+name: Table 1
+table_doi: 10.17182/hepdata.136060.v1/t1
+---
+data_file: summary_table_rc.yaml
+description: Measured cross section ratios for the W+D production. The $R_{c}(D^{(*)})$
+  observable is obtained by combining the individual measurements of $R_{c}(D^{+})$
+  and $R_{c}(D^{*+})$ as explained in the text. The displayed cross sections are integrated
+  over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [RC]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 11, Page 34 of preprint
+name: Table 2
+table_doi: 10.17182/hepdata.136060.v1/t2
+---
+data_file: diff_dplus_pt.yaml
+description: Measured $p_{\mathrm{T}}(D^{+})$ differential fiducial cross-section
+  times the single-lepton-flavor W boson branching ratio in the $W^{-}+D^{+}$ channel.
+  The last $p_{\mathrm{T}}$ bin has no upper bound. The displayed cross sections are
+  integrated over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DD_PT, 1/SIG DSIG/DD_PT]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 18, Page 46 of preprint
+name: Table 3
+table_doi: 10.17182/hepdata.136060.v1/t3
+---
+data_file: diff_dminus_pt.yaml
+description: Measured $p_{\mathrm{T}}(D^{-})$ differential fiducial cross-section
+  times the single-lepton-flavor W boson branching ratio in the $W^{+}+D^{-}$ channel.
+  The last $p_{\mathrm{T}}$ bin has no upper bound. The displayed cross sections are
+  integrated over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DD_PT, 1/SIG DSIG/DD_PT]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 18, Page 46 of preprint
+name: Table 4
+table_doi: 10.17182/hepdata.136060.v1/t4
+---
+data_file: diff_dplus_eta.yaml
+description: Measured $|\eta(\ell)|$ differential fiducial cross-section times the
+  single-lepton-flavor W boson branching ratio in the $W^{-}+D^{+}$ channel. The displayed
+  cross sections are integrated over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DLEP_ABS_ETA, 1/SIG DSIG/DLEP_ABS_ETA]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 19, Page 47 of preprint
+name: Table 5
+table_doi: 10.17182/hepdata.136060.v1/t5
+---
+data_file: diff_dminus_eta.yaml
+description: Measured $|\eta(\ell)|$ differential fiducial cross-section times the
+  single-lepton-flavor W boson branching ratio in the $W^{+}+D^{-}$ channel. The displayed
+  cross sections are integrated over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DLEP_ABS_ETA, 1/SIG DSIG/DLEP_ABS_ETA]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 19, Page 47 of preprint
+name: Table 6
+table_doi: 10.17182/hepdata.136060.v1/t6
+---
+data_file: diff_dstarplus_pt.yaml
+description: Measured $p_{\mathrm{T}}(D^{*+})$ differential fiducial cross-section
+  times the single-lepton-flavor W boson branching ratio in the $W^{-}+D^{*+}$ channel.
+  The last $p_{\mathrm{T}}$ bin has no upper bound. The displayed cross sections are
+  integrated over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DD_PT, 1/SIG DSIG/DD_PT]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 20, Page 47 of preprint
+name: Table 7
+table_doi: 10.17182/hepdata.136060.v1/t7
+---
+data_file: diff_dstarminus_pt.yaml
+description: Measured $p_{\mathrm{T}}(D^{*-})$ differential fiducial cross-section
+  times the single-lepton-flavor W boson branching ratio in the $W^{+}+D^{*-}$ channel.
+  The last $p_{\mathrm{T}}$ bin has no upper bound. The displayed cross sections are
+  integrated over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DD_PT, 1/SIG DSIG/DD_PT]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 20, Page 47 of preprint
+name: Table 8
+table_doi: 10.17182/hepdata.136060.v1/t8
+---
+data_file: diff_dstarplus_eta.yaml
+description: Measured $|\eta(\ell)|$ differential fiducial cross-section times the
+  single-lepton-flavor W boson branching ratio in the $W^{-}+D^{*+}$ channel. The
+  displayed cross sections are integrated over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DLEP_ABS_ETA, 1/SIG DSIG/DLEP_ABS_ETA]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 21, Page 48 of preprint
+name: Table 9
+table_doi: 10.17182/hepdata.136060.v1/t9
+---
+data_file: diff_dstarminus_eta.yaml
+description: Measured $|\eta(\ell)|$ differential fiducial cross-section times the
+  single-lepton-flavor W boson branching ratio in the $W^{+}+D^{*-}$ channel. The
+  displayed cross sections are integrated over each differential bin.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DLEP_ABS_ETA, 1/SIG DSIG/DLEP_ABS_ETA]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 21, Page 48 of preprint
+name: Table 10
+table_doi: 10.17182/hepdata.136060.v1/t10
+---
+data_file: Covariance_statOnly_dplus_pt.yaml
+description: The data statistical uncertainty covariance matrix for the differential
+  $p_{\mathrm{T}}(D^{\pm})$ fit in the $D^{\pm}$ channel (Tables 3 and 4).
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [COV]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Figure 11a, Page 49 of preprint
+name: Table 11
+table_doi: 10.17182/hepdata.136060.v1/t11
+---
+data_file: Covariance_statOnly_dplus_eta.yaml
+description: The data statistical uncertainty covariance matrix for the differential
+  $|\eta(\ell)|$ fit in the $D^{\pm}$ channel (Tables 5 and 6).
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [COV]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Figure 11b, Page 49 of preprint
+name: Table 12
+table_doi: 10.17182/hepdata.136060.v1/t12
+---
+data_file: Covariance_statOnly_dstar_pt.yaml
+description: The data statistical uncertainty covariance matrix for the differential
+  $p_{\mathrm{T}}(D^{*\pm})$ fit in the $D^{*\pm}$ channel (Tables 7 and 8).
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [COV]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Figure 11c, Page 49 of preprint
+name: Table 13
+table_doi: 10.17182/hepdata.136060.v1/t13
+---
+data_file: Covariance_statOnly_dstar_eta.yaml
+description: The data statistical uncertainty covariance matrix for the differential
+  $|\eta(\ell)|$ fit in the $D^{*\pm}$ channel (Tables 9 and 10).
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [COV]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Figure 11d, Page 49 of preprint
+name: Table 14
+table_doi: 10.17182/hepdata.136060.v1/t14
+---
+data_file: Combined_Covariance_postfit_dplus_pt.yaml
+description: The combined statistical and systematic uncertainty covariance matrix
+  for the differential $p_{\mathrm{T}}(D^{\pm})$ fit in the $D^{\pm}$ channel (Tables
+  3 and 4).
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [COV]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Figure 12a, Page 50 of preprint
+name: Table 15
+table_doi: 10.17182/hepdata.136060.v1/t15
+---
+data_file: Combined_Covariance_postfit_dplus_eta.yaml
+description: The combined statistical and systematic uncertainty covariance matrix
+  for the differential $|\eta(\ell)|$ fit in the $D^{\pm}$ channel (Tables 5 and 6).
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [COV]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Figure 12b, Page 50 of preprint
+name: Table 16
+table_doi: 10.17182/hepdata.136060.v1/t16
+---
+data_file: Combined_Covariance_postfit_dstar_pt.yaml
+description: The combined statistical and systematic uncertainty covariance matrix
+  for the differential $p_{\mathrm{T}}(D^{*\pm})$ fit in the $D^{*\pm}$ channel (Tables
+  7 and 8).
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [COV]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Figure 12c, Page 50 of preprint
+name: Table 17
+table_doi: 10.17182/hepdata.136060.v1/t17
+---
+data_file: Combined_Covariance_postfit_dstar_eta.yaml
+description: The combined statistical and systematic uncertainty covariance matrix
+  for the differential $|\eta(\ell)|$ fit in the $D^{*\pm}$ channel (Tables 9 and
+  10).
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [COV]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Figure 12d, Page 50 of preprint
+name: Table 18
+table_doi: 10.17182/hepdata.136060.v1/t18
+---
+data_file: dplus_minus.yaml
+description: Measured $|\eta(\ell)|$ differential fiducial cross-section times the
+  single-lepton-flavor W boson branching ratio in the $W^{-}+D^{+}$ channel with the
+  full breakdown of uncertainties.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DLEP_ABS_ETA]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 7, auxiliary material
+name: Table 19
+table_doi: 10.17182/hepdata.136060.v1/t19
+---
+data_file: dplus_plus.yaml
+description: Measured $|\eta(\ell)|$ differential fiducial cross-section times the
+  single-lepton-flavor W boson branching ratio in the $W^{+}+D^{-}$ channel with the
+  full breakdown of uncertainties.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DLEP_ABS_ETA]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 7, auxiliary material
+name: Table 20
+table_doi: 10.17182/hepdata.136060.v1/t20
+---
+data_file: dstar_minus.yaml
+description: Measured $|\eta(\ell)|$ differential fiducial cross-section times the
+  single-lepton-flavor W boson branching ratio in the $W^{-}+D^{*+}$ channel with
+  the full breakdown of uncertainties.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DLEP_ABS_ETA]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 8, auxiliary material
+name: Table 21
+table_doi: 10.17182/hepdata.136060.v1/t21
+---
+data_file: dstar_plus.yaml
+description: Measured $|\eta(\ell)|$ differential fiducial cross-section times the
+  single-lepton-flavor W boson branching ratio in the $W^{+}+D^{*-}$ channel with
+  the full breakdown of uncertainties.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [DSIG/DLEP_ABS_ETA]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 8, auxiliary material
+name: Table 22
+table_doi: 10.17182/hepdata.136060.v1/t22
+---
+data_file: np_names.yaml
+description: Descriptions of nuisance parameters.
+keywords:
+- name: reactions
+  values: [P P --> W D]
+- name: observables
+  values: [NPS]
+- name: cmenergies
+  values: [13000.0]
+- name: phrases
+  values: [Proton-Proton Scattering, W Production, D production]
+location: Data from Table 9, auxiliary material
+name: Table 23
+table_doi: 10.17182/hepdata.136060.v1/t23

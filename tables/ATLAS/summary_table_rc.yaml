@@ -1,0 +1,24 @@
+dependent_variables:
+- header: {name: RC}
+  qualifiers:
+  - {name: LUMINOSITY, units: 'fb$^{-1}$', value: 139}
+  - {name: SQRT(S), units: GeV, value: 13000}
+  values:
+  - errors:
+    - {label: stat, symerror: 0.007}
+    - {label: syst, symerror: 0.012}
+    value: 0.965
+  - errors:
+    - {label: stat, symerror: 0.01}
+    - {label: syst, symerror: 0.013}
+    value: 0.98
+  - errors:
+    - {label: stat, symerror: 0.006}
+    - {label: syst, symerror: 0.011}
+    value: 0.971
+independent_variables:
+- header: {name: Observable}
+  values:
+  - {value: '$R_{c}(D^{+})$'}
+  - {value: '$R_{c}(D^{*+})$'}
+  - {value: '$R_{c}(D^{(*)})$'}

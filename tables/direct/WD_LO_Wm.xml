@@ -1,0 +1,857 @@
+<StripperMeasurement>
+  <nevents> 1852822299 </nevents>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.815,0,0,0,0 </values>
+    <errors> 0.0157179,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (0.500000,0.500000,0.500000)*ET(W) </scales>
+    <values> 132.638,0,0,0,0 </values>
+    <errors> 0.0173579,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (0.500000,0.500000,1.000000)*ET(W) </scales>
+    <values> 126.163,0,0,0,0 </values>
+    <errors> 0.0163114,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (0.500000,1.000000,0.500000)*ET(W) </scales>
+    <values> 144.372,0,0,0,0 </values>
+    <errors> 0.018779,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (0.500000,1.000000,1.000000)*ET(W) </scales>
+    <values> 137.219,0,0,0,0 </values>
+    <errors> 0.0175782,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,0.500000,0.500000)*ET(W) </scales>
+    <values> 118.716,0,0,0,0 </values>
+    <errors> 0.015519,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,0.500000,1.000000)*ET(W) </scales>
+    <values> 112.927,0,0,0,0 </values>
+    <errors> 0.014587,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,0.500000)*ET(W) </scales>
+    <values> 129.21,0,0,0,0 </values>
+    <errors> 0.0167878,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,2.000000)*ET(W) </scales>
+    <values> 117.285,0,0,0,0 </values>
+    <errors> 0.0149552,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,2.000000,1.000000)*ET(W) </scales>
+    <values> 130.702,0,0,0,0 </values>
+    <errors> 0.0166363,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,2.000000,2.000000)*ET(W) </scales>
+    <values> 124.748,0,0,0,0 </values>
+    <errors> 0.0157819,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (2.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 111.204,0,0,0,0 </values>
+    <errors> 0.0142212,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (2.000000,1.000000,2.000000)*ET(W) </scales>
+    <values> 106.202,0,0,0,0 </values>
+    <errors> 0.0135337,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (2.000000,2.000000,1.000000)*ET(W) </scales>
+    <values> 118.339,0,0,0,0 </values>
+    <errors> 0.0150508,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (2.000000,2.000000,2.000000)*ET(W) </scales>
+    <values> 112.954,0,0,0,0 </values>
+    <errors> 0.0142806,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/1 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.259,0,0,0,0 </values>
+    <errors> 0.0157836,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/2 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.245,0,0,0,0 </values>
+    <errors> 0.0156341,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/3 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.191,0,0,0,0 </values>
+    <errors> 0.0157663,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/4 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.472,0,0,0,0 </values>
+    <errors> 0.0156739,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/5 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.462,0,0,0,0 </values>
+    <errors> 0.0156572,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/6 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.392,0,0,0,0 </values>
+    <errors> 0.0158191,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/7 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.159,0,0,0,0 </values>
+    <errors> 0.0154778,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/8 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 124.161,0,0,0,0 </values>
+    <errors> 0.0159148,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/9 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.724,0,0,0,0 </values>
+    <errors> 0.0155634,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/10 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.94,0,0,0,0 </values>
+    <errors> 0.015878,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/11 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.371,0,0,0,0 </values>
+    <errors> 0.0158054,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/12 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.278,0,0,0,0 </values>
+    <errors> 0.0156343,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/13 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.255,0,0,0,0 </values>
+    <errors> 0.0156365,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/14 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.214,0,0,0,0 </values>
+    <errors> 0.0157762,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/15 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.026,0,0,0,0 </values>
+    <errors> 0.0157481,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/16 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.348,0,0,0,0 </values>
+    <errors> 0.0156515,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/17 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.735,0,0,0,0 </values>
+    <errors> 0.0156932,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/18 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.868,0,0,0,0 </values>
+    <errors> 0.0157359,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/19 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.921,0,0,0,0 </values>
+    <errors> 0.0157232,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/20 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.668,0,0,0,0 </values>
+    <errors> 0.0157117,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/21 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.717,0,0,0,0 </values>
+    <errors> 0.0157083,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/22 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.982,0,0,0,0 </values>
+    <errors> 0.0157363,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/23 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.404,0,0,0,0 </values>
+    <errors> 0.0156565,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/24 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.803,0,0,0,0 </values>
+    <errors> 0.0158692,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/25 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.401,0,0,0,0 </values>
+    <errors> 0.0158145,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/26 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.164,0,0,0,0 </values>
+    <errors> 0.0156116,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/27 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.266,0,0,0,0 </values>
+    <errors> 0.0156377,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/28 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 124.293,0,0,0,0 </values>
+    <errors> 0.0159354,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/29 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.697,0,0,0,0 </values>
+    <errors> 0.015718,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/30 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.883,0,0,0,0 </values>
+    <errors> 0.0157185,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/31 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.825,0,0,0,0 </values>
+    <errors> 0.015708,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/32 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.724,0,0,0,0 </values>
+    <errors> 0.0157412,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/33 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.674,0,0,0,0 </values>
+    <errors> 0.0156955,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/34 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.967,0,0,0,0 </values>
+    <errors> 0.015742,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/35 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.634,0,0,0,0 </values>
+    <errors> 0.0156938,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/36 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.067,0,0,0,0 </values>
+    <errors> 0.0157517,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/37 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.55,0,0,0,0 </values>
+    <errors> 0.0156771,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/38 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.963,0,0,0,0 </values>
+    <errors> 0.0157411,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/39 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.317,0,0,0,0 </values>
+    <errors> 0.0157936,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/40 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.556,0,0,0,0 </values>
+    <errors> 0.0155315,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/41 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.797,0,0,0,0 </values>
+    <errors> 0.0157016,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/42 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.776,0,0,0,0 </values>
+    <errors> 0.015728,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/43 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.762,0,0,0,0 </values>
+    <errors> 0.0157094,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/44 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.96,0,0,0,0 </values>
+    <errors> 0.0157381,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/45 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.83,0,0,0,0 </values>
+    <errors> 0.0157312,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/46 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.276,0,0,0,0 </values>
+    <errors> 0.0156288,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/47 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.934,0,0,0,0 </values>
+    <errors> 0.0157358,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/48 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.266,0,0,0,0 </values>
+    <errors> 0.0156349,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/49 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.591,0,0,0,0 </values>
+    <errors> 0.0156866,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/50 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.153,0,0,0,0 </values>
+    <errors> 0.0157662,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/51 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.822,0,0,0,0 </values>
+    <errors> 0.0157137,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/52 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.787,0,0,0,0 </values>
+    <errors> 0.0157196,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/53 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.792,0,0,0,0 </values>
+    <errors> 0.015714,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/54 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.7,0,0,0,0 </values>
+    <errors> 0.0157091,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/55 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.049,0,0,0,0 </values>
+    <errors> 0.0157497,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/56 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.772,0,0,0,0 </values>
+    <errors> 0.0157104,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/57 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 126.736,0,0,0,0 </values>
+    <errors> 0.016281,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/58 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.305,0,0,0,0 </values>
+    <errors> 0.0153731,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/59 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.909,0,0,0,0 </values>
+    <errors> 0.0156882,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/60 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 124.203,0,0,0,0 </values>
+    <errors> 0.0158299,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/61 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.425,0,0,0,0 </values>
+    <errors> 0.0157996,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/62 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.381,0,0,0,0 </values>
+    <errors> 0.0156669,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/63 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 119.968,0,0,0,0 </values>
+    <errors> 0.0153861,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with MSHT20nnlo_as118/64 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.374,0,0,0,0 </values>
+    <errors> 0.0156231,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/0 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.943,0,0,0,0 </values>
+    <errors> 0.0155496,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/1 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.79,0,0,0,0 </values>
+    <errors> 0.0155303,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/2 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.096,0,0,0,0 </values>
+    <errors> 0.015569,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/3 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.027,0,0,0,0 </values>
+    <errors> 0.0155606,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/4 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.859,0,0,0,0 </values>
+    <errors> 0.0155386,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/5 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.7,0,0,0,0 </values>
+    <errors> 0.0155182,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/6 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.186,0,0,0,0 </values>
+    <errors> 0.0155811,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/7 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.214,0,0,0,0 </values>
+    <errors> 0.0155823,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/8 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.679,0,0,0,0 </values>
+    <errors> 0.0155176,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/9 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.678,0,0,0,0 </values>
+    <errors> 0.0155166,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/10 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.212,0,0,0,0 </values>
+    <errors> 0.0155831,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/11 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.428,0,0,0,0 </values>
+    <errors> 0.0154833,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/12 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.462,0,0,0,0 </values>
+    <errors> 0.0156166,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/13 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.599,0,0,0,0 </values>
+    <errors> 0.0155065,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/14 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.276,0,0,0,0 </values>
+    <errors> 0.0155914,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/15 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.289,0,0,0,0 </values>
+    <errors> 0.0154662,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/16 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.574,0,0,0,0 </values>
+    <errors> 0.0156299,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/17 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.207,0,0,0,0 </values>
+    <errors> 0.0155827,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/18 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.618,0,0,0,0 </values>
+    <errors> 0.0155091,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/19 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.393,0,0,0,0 </values>
+    <errors> 0.015605,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/20 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.372,0,0,0,0 </values>
+    <errors> 0.015479,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/21 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.799,0,0,0,0 </values>
+    <errors> 0.0155308,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/22 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.968,0,0,0,0 </values>
+    <errors> 0.0155535,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/23 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.168,0,0,0,0 </values>
+    <errors> 0.0155752,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/24 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.704,0,0,0,0 </values>
+    <errors> 0.0155221,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/25 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 119.536,0,0,0,0 </values>
+    <errors> 0.0153656,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/26 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.657,0,0,0,0 </values>
+    <errors> 0.015645,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/27 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.29,0,0,0,0 </values>
+    <errors> 0.0155968,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/28 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.469,0,0,0,0 </values>
+    <errors> 0.015487,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/29 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.986,0,0,0,0 </values>
+    <errors> 0.0155557,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/30 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.058,0,0,0,0 </values>
+    <errors> 0.0155628,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/31 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.394,0,0,0,0 </values>
+    <errors> 0.0156083,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/32 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.442,0,0,0,0 </values>
+    <errors> 0.0154849,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/33 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.584,0,0,0,0 </values>
+    <errors> 0.0155052,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/34 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.271,0,0,0,0 </values>
+    <errors> 0.0155902,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/35 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.269,0,0,0,0 </values>
+    <errors> 0.0155882,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/36 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.261,0,0,0,0 </values>
+    <errors> 0.0154655,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/37 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.481,0,0,0,0 </values>
+    <errors> 0.0156143,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/38 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.368,0,0,0,0 </values>
+    <errors> 0.0154801,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/39 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 123.684,0,0,0,0 </values>
+    <errors> 0.0158772,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/40 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 118.2,0,0,0,0 </values>
+    <errors> 0.0152212,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/41 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 119.635,0,0,0,0 </values>
+    <errors> 0.0153902,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/42 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.181,0,0,0,0 </values>
+    <errors> 0.0156991,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/43 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.351,0,0,0,0 </values>
+    <errors> 0.0154742,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/44 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.097,0,0,0,0 </values>
+    <errors> 0.0154404,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/45 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.378,0,0,0,0 </values>
+    <errors> 0.0154775,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/46 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.949,0,0,0,0 </values>
+    <errors> 0.0155381,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/47 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.438,0,0,0,0 </values>
+    <errors> 0.0156144,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/48 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.492,0,0,0,0 </values>
+    <errors> 0.0154905,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/49 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.998,0,0,0,0 </values>
+    <errors> 0.0156848,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/50 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 120.654,0,0,0,0 </values>
+    <errors> 0.015515,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/51 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 121.214,0,0,0,0 </values>
+    <errors> 0.0155903,0,0,0,0 </errors> </xsection>
+  <xsection>
+    <incoming> p p with ATLASpdf21_T1/52 </incoming>
+    <outgoing> B with DMesonFFs/2 </outgoing>
+    <scales> (muR,muF,muFr) = (1.000000,1.000000,1.000000)*ET(W) </scales>
+    <values> 122.703,0,0,0,0 </values>
+    <errors> 0.0157753,0,0,0,0 </errors> </xsection>
+  <observable>
+    <description> AbsPseudoRapidity </description>
+    <histogram>
+      <smearing> 0 </smearing>
+      <edges> -1,0.5,1,1.5,2,2.5 </edges>
+      <bin>
+        <nhits> 0 </nhits>
+        <values> 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 272163783 </nhits>
+        <values> 7.52962,8.1344,7.77302,8.8065,8.40908,7.28377,6.96071,7.88492,7.2203,7.98383,7.65168,6.82015,6.5403,7.23114,6.93067,7.53232,7.52619,7.58482,7.47922,7.58004,7.44701,7.47483,7.57418,7.47312,7.58788,7.529,7.53025,7.5184,7.53765,7.53946,7.50796,7.54354,7.52002,7.56267,7.48447,7.52172,7.54235,7.52218,7.54768,7.52768,7.53283,7.51599,7.56639,7.49117,7.55171,7.5399,7.49423,7.51648,7.54383,7.52369,7.53798,7.53053,7.52931,7.53614,7.51628,7.55269,7.50719,7.51603,7.54792,7.5175,7.5189,7.53372,7.51052,7.51843,7.5436,7.52352,7.53079,7.52711,7.50498,7.54277,7.52639,7.63745,7.45775,7.51955,7.56136,7.53781,7.51186,7.36222,7.50353,7.61235,7.60016,7.62458,7.61787,7.60681,7.59896,7.62572,7.63197,7.59317,7.5935,7.63139,7.57762,7.64746,7.59499,7.62876,7.57914,7.64366,7.63661,7.58431,7.65988,7.55802,7.60208,7.6151,7.644,7.58008,7.56753,7.61356,7.61986,7.59779,7.60834,7.62582,7.63081,7.59107,7.58021,7.64307,7.67524,7.52886,7.63279,7.58925,7.68292,7.52386,7.5649,7.65053,7.58812,7.56281,7.59772,7.60713,7.64028,7.5877,7.65383,7.60534,7.63239,7.79295,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.00157103,0.00172595,0.00159959,0.00190251,0.00175707,0.00154295,0.0014304,0.00170063,0.00147953,0.00168861,0.00158575,0.00142136,0.00133887,0.00152762,0.00143486,0.00156938,0.00157314,0.00158204,0.00156097,0.00158517,0.00154789,0.001567,0.00157433,0.00156365,0.00157864,0.00157254,0.00156957,0.00156669,0.00157412,0.0015739,0.00156469,0.00157632,0.0015674,0.00157966,0.0015592,0.00156472,0.00158159,0.00157023,0.00157299,0.00156989,0.00157256,0.00157023,0.00157318,0.00155584,0.00157986,0.00157595,0.00155545,0.00156756,0.00157476,0.00157129,0.00157071,0.00157058,0.00157131,0.00156878,0.0015776,0.00157632,0.00156577,0.00156843,0.00157475,0.00156681,0.00157294,0.00157157,0.00156845,0.00156944,0.00157285,0.00156868,0.00157218,0.0015723,0.00156384,0.00157252,0.00157245,0.00158924,0.0015587,0.00156993,0.00157529,0.00157061,0.00156797,0.00153336,0.00157306,0.00157688,0.00157448,0.00157929,0.00157787,0.00157588,0.00157417,0.00157959,0.00158159,0.00157227,0.00157276,0.00158105,0.00156987,0.00158398,0.00157354,0.00158004,0.00157002,0.00158335,0.00158294,0.00157,0.00158823,0.00156429,0.00157494,0.00157722,0.00158509,0.0015687,0.00157249,0.0015731,0.0015773,0.00157485,0.00157564,0.00158028,0.00157978,0.00157338,0.00156927,0.00158433,0.00159232,0.00155752,0.00158084,0.00157237,0.00158831,0.00156148,0.00156887,0.00158342,0.00157462,0.00156801,0.00157562,0.00157765,0.00158204,0.00157234,0.00158329,0.00157596,0.00157986,0.00161624,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 376854524 </nhits>
+        <values> 7.02073,7.57978,7.24008,8.21511,7.84107,6.78687,6.48318,7.35512,6.72981,7.45013,7.13748,6.35898,6.0958,6.74753,6.46471,7.0285,7.01077,7.06807,6.9775,7.05484,6.96483,6.95636,7.07307,6.96276,7.08049,7.02897,7.01277,7.0052,7.03181,7.03001,7.00028,7.03298,7.01228,7.0488,6.98236,7.01419,7.03139,7.01239,7.04092,7.02456,7.01734,7.00393,7.06599,6.98944,7.0387,7.02805,6.9945,7.00923,7.03314,7.01431,7.02974,7.02129,7.02057,7.03086,6.99769,7.03607,7.00546,7.00975,7.03627,7.01054,7.00893,7.02521,6.99988,7.00971,7.03507,7.01505,7.02221,7.01797,7.00063,7.03338,7.01748,7.1362,6.94433,7.00676,7.05875,7.03043,7.00428,6.86909,6.98704,7.11084,7.09978,7.12194,7.11601,7.10565,7.09791,7.12377,7.12855,7.09354,7.09348,7.12838,7.07854,7.1435,7.09395,7.12687,7.07838,7.14157,7.13223,7.08592,7.15211,7.06302,7.10131,7.11334,7.13733,7.08369,7.0607,7.11965,7.11965,7.09531,7.10826,7.12234,7.12969,7.08928,7.08247,7.13777,7.16292,7.03899,7.13113,7.08809,7.18784,7.0184,7.06266,7.15075,7.08557,7.06319,7.09401,7.10558,7.13788,7.08687,7.15331,7.10293,7.12998,7.2705,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.00131638,0.00144235,0.00134491,0.00158457,0.00147214,0.00128954,0.00120276,0.00141655,0.00124658,0.0014107,0.001332,0.00119105,0.00112813,0.00127629,0.00120533,0.00131617,0.00131666,0.00132559,0.00130798,0.00132618,0.00130037,0.00130942,0.00132208,0.00130808,0.00132498,0.00131719,0.00131563,0.00131333,0.00131857,0.00131832,0.0013121,0.00131979,0.00131404,0.0013228,0.0013076,0.00131332,0.00132159,0.00131539,0.00131881,0.00131583,0.0013172,0.0013147,0.00132092,0.00130687,0.00132191,0.00131934,0.00130678,0.0013139,0.00131906,0.00131584,0.00131716,0.00131643,0.00131639,0.00131607,0.00131788,0.00132002,0.00131275,0.00131439,0.0013193,0.00131355,0.00131623,0.00131693,0.0013138,0.00131471,0.00131844,0.00131478,0.00131705,0.00131657,0.0013114,0.00131824,0.00131662,0.00133323,0.0013051,0.00131516,0.00132085,0.00131658,0.00131376,0.00128756,0.00131373,0.00133186,0.00132984,0.00133389,0.00133276,0.00133096,0.00132948,0.00133424,0.00133556,0.00132825,0.00132847,0.0013353,0.00132603,0.00133778,0.00132891,0.00133466,0.00132597,0.00133743,0.00133655,0.0013265,0.00134044,0.00132216,0.0013301,0.00133229,0.00133794,0.00132575,0.00132605,0.00133054,0.00133272,0.00132967,0.00133103,0.00133447,0.00133475,0.00132846,0.00132611,0.00133744,0.00134338,0.00131686,0.00133519,0.00132806,0.00134247,0.001318,0.00132454,0.00133785,0.00132909,0.00132389,0.00133011,0.00133137,0.00133648,0.00132778,0.00133818,0.0013309,0.00133488,0.00136336,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 381206711 </nhits>
+        <values> 6.09779,6.57759,6.27737,7.14208,6.81089,5.889,5.62061,6.39385,5.84055,6.47912,6.20233,5.52264,5.28994,5.86767,5.61728,6.11244,6.079,6.13114,6.06733,6.1065,6.0835,6.02347,6.1582,6.04116,6.15618,6.11853,6.07775,6.07638,6.11306,6.10641,6.07877,6.10664,6.0917,6.11699,6.07151,6.09244,6.10668,6.08757,6.1225,6.11072,6.08396,6.07708,6.15363,6.07761,6.10938,6.1011,6.08426,6.08902,6.10725,6.09098,6.10734,6.09646,6.09862,6.11297,6.06101,6.10276,6.09197,6.09118,6.10867,6.09127,6.08376,6.10269,6.07503,6.08738,6.11224,6.09339,6.09929,6.09512,6.08488,6.10918,6.09497,6.22569,6.01418,6.07627,6.14596,6.11129,6.08269,5.96857,6.06045,6.16837,6.15933,6.17745,6.17286,6.16387,6.15653,6.18022,6.18282,6.15428,6.15377,6.18314,6.1407,6.19633,6.15263,6.18344,6.13798,6.19736,6.18483,6.14883,6.199,6.13177,6.16023,6.17042,6.18644,6.14959,6.11201,6.18824,6.17921,6.15145,6.16798,6.17663,6.18739,6.1469,6.14647,6.18884,6.20259,6.11623,6.18849,6.14613,6.25663,6.06961,6.11903,6.21137,6.14231,6.1252,6.14839,6.16387,6.19313,6.14624,6.21154,6.15898,6.18513,6.29087,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.00108501,0.00118332,0.00111586,0.00129161,0.00121324,0.00105811,0.000998058,0.0011548,0.00103703,0.0011562,0.0011017,0.000981809,0.000938587,0.00104615,0.000997022,0.00108662,0.00108295,0.00109233,0.00107834,0.00108962,0.00107753,0.00107382,0.00109418,0.00107528,0.00109508,0.00108665,0.00108346,0.00108232,0.00108694,0.00108628,0.0010822,0.00108684,0.00108375,0.0010893,0.00107916,0.00108447,0.001086,0.00108374,0.00108811,0.00108573,0.00108436,0.00108209,0.00109293,0.00108057,0.00108758,0.00108599,0.00108143,0.00108335,0.00108681,0.00108385,0.00108663,0.00108539,0.00108482,0.00108685,0.00108086,0.00108672,0.00108324,0.00108342,0.00108734,0.00108347,0.00108302,0.00108571,0.00108174,0.00108323,0.00108736,0.00108405,0.00108531,0.00108431,0.00108219,0.00108711,0.00108434,0.001103,0.00107316,0.00108302,0.00109094,0.00108615,0.00108271,0.00106318,0.00107768,0.00110538,0.00110371,0.00110706,0.00110618,0.00110457,0.00110328,0.00110747,0.00110807,0.00110275,0.00110269,0.0011081,0.00110041,0.00111041,0.00110274,0.00110788,0.0011002,0.00111029,0.00110874,0.00110146,0.00111148,0.00109825,0.00110382,0.00110584,0.0011093,0.00110135,0.00109717,0.00110716,0.00110675,0.00110293,0.00110505,0.00110713,0.00110839,0.00110193,0.00110115,0.00110938,0.00111303,0.00109459,0.00110844,0.00110192,0.00111705,0.00109128,0.00109805,0.00111149,0.00110155,0.00109794,0.00110268,0.0011043,0.00110966,0.00110157,0.00111202,0.00110417,0.00110843,0.00112972,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 315206136 </nhits>
+        <values> 4.90073,5.28449,5.03635,5.74877,5.47458,4.7306,4.50881,5.14581,4.68824,5.21352,4.98465,4.438,4.24579,4.72102,4.51399,4.91936,4.87684,4.9181,4.88487,4.88705,4.92312,4.82824,4.95966,4.85278,4.95018,4.92744,4.87491,4.87715,4.91755,4.90865,4.88325,4.90315,4.89906,4.90876,4.88968,4.89653,4.90783,4.88757,4.93244,4.92162,4.87764,4.87859,4.96042,4.8929,4.90523,4.90097,4.89747,4.89501,4.90691,4.89386,4.91032,4.89491,4.90401,4.91976,4.85324,4.89913,4.90062,4.89842,4.90675,4.89924,4.88287,4.90555,4.87839,4.89163,4.91421,4.89917,4.90098,4.89878,4.89516,4.9102,4.89867,5.04,4.81094,4.86998,4.95645,4.9205,4.88557,4.79238,4.87361,4.8964,4.88987,4.90296,4.8999,4.89289,4.88648,4.90633,4.90713,4.88593,4.88541,4.90753,4.8751,4.91791,4.8827,4.90961,4.87013,4.92164,4.90726,4.88309,4.91513,4.87271,4.89011,4.89786,4.90578,4.88637,4.83927,4.9245,4.909,4.87874,4.89795,4.90124,4.91436,4.8764,4.88188,4.90961,4.91182,4.86621,4.9162,4.87499,4.99567,4.79367,4.84696,4.94206,4.87175,4.86097,4.87452,4.89423,4.91696,4.87781,4.93788,4.8857,4.90885,4.97425,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.000878645,0.000960632,0.000908906,0.00104243,0.000982487,0.000859001,0.000812946,0.000932037,0.00084136,0.000932033,0.000889844,0.000795071,0.000761475,0.000843313,0.000805282,0.00088179,0.000874628,0.000883095,0.00087459,0.00087769,0.000880276,0.000864954,0.000889853,0.000868977,0.000888657,0.000882392,0.000875058,0.000875196,0.000881115,0.000879847,0.000876009,0.000878882,0.000878511,0.000880534,0.000876095,0.000878847,0.000878374,0.000876527,0.000883847,0.000881762,0.000875277,0.000874669,0.000889427,0.000877573,0.000879271,0.000878373,0.000878972,0.000877507,0.000879879,0.000877263,0.000880576,0.000878296,0.000878861,0.000882109,0.000870179,0.000878626,0.000878542,0.000877747,0.000880162,0.000878552,0.000874695,0.000879505,0.000874671,0.000876893,0.000881139,0.00087804,0.000878881,0.000877784,0.000877512,0.000880619,0.000877776,0.000901197,0.00086443,0.000877691,0.000884575,0.000881269,0.000876368,0.000861629,0.000870534,0.000889483,0.000888209,0.000890765,0.000890166,0.000888802,0.00088768,0.000891289,0.000891351,0.000887666,0.00088746,0.000891533,0.000885538,0.000893474,0.000887134,0.00089174,0.000884955,0.000893817,0.000891633,0.000886903,0.000893083,0.000884992,0.00088815,0.000889952,0.000891421,0.000887408,0.000879712,0.00089385,0.00089143,0.000886677,0.000889616,0.000890484,0.000892596,0.000886016,0.000886814,0.000891921,0.000893238,0.00088301,0.000892467,0.000886195,0.000903397,0.000874291,0.000881839,0.000896228,0.000885188,0.000882929,0.000885994,0.000888216,0.000893275,0.000886084,0.000896395,0.000887954,0.000892205,0.000905794,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 198356592 </nhits>
+        <values> 3.60703,3.8934,3.70397,4.23953,4.03012,3.4847,3.31537,3.79422,3.44516,3.83858,3.66425,3.266,3.11956,3.47549,3.31778,3.62381,3.58554,3.6121,3.60241,3.58457,3.64382,3.55268,3.65121,3.57464,3.64046,3.62584,3.58886,3.58876,3.62008,3.61378,3.59212,3.59925,3.61231,3.60409,3.611,3.60565,3.60948,3.59068,3.64638,3.63084,3.58034,3.58762,3.65938,3.61101,3.60473,3.60578,3.60929,3.60395,3.61037,3.60039,3.61628,3.59504,3.61372,3.62692,3.55661,3.60517,3.60664,3.60696,3.60988,3.61097,3.58426,3.61097,3.58881,3.59995,3.61811,3.60943,3.60476,3.60607,3.60695,3.61447,3.60531,3.75,3.51621,3.57025,3.65811,3.6324,3.59112,3.51839,3.5989,3.48682,3.48278,3.49088,3.4892,3.48444,3.47955,3.4941,3.49417,3.47966,3.47964,3.49411,3.47257,3.5012,3.47606,3.49731,3.46679,3.50622,3.49294,3.47897,3.49581,3.47419,3.48261,3.48762,3.49,3.48318,3.43826,3.51555,3.49977,3.47012,3.48926,3.48901,3.50182,3.47037,3.47856,3.49409,3.48844,3.47463,3.50537,3.46727,3.58808,3.38977,3.44115,3.53141,3.467,3.46183,3.46625,3.4881,3.50153,3.47329,3.52239,3.47609,3.49377,3.524,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.000749582,0.000819695,0.000777624,0.000887155,0.000838068,0.00073305,0.000695627,0.000793277,0.00071938,0.000793119,0.000758715,0.000678354,0.000651165,0.000717686,0.000686696,0.000753351,0.000744771,0.000751222,0.000748092,0.000744847,0.0007574,0.000736648,0.000760174,0.000741705,0.000757748,0.000753944,0.000745412,0.000745778,0.000752306,0.000750983,0.000746505,0.000747932,0.000750752,0.000749127,0.000750243,0.000749704,0.000749429,0.000746229,0.000757798,0.000754756,0.000743844,0.000745205,0.000761451,0.000750736,0.000748933,0.000748904,0.000751315,0.000748794,0.00075044,0.000748115,0.000751627,0.000747512,0.000750755,0.00075409,0.000738335,0.000749165,0.000749701,0.000749315,0.000750397,0.000750712,0.000744007,0.000750493,0.000745386,0.000747952,0.000752074,0.000749733,0.000749372,0.000749022,0.000749594,0.000751299,0.000748903,0.000779372,0.000731272,0.000745916,0.00075735,0.00075436,0.000746655,0.000732869,0.00074525,0.000734636,0.000733713,0.000735564,0.000735181,0.00073409,0.000733094,0.000736178,0.000736049,0.00073326,0.000733133,0.000736161,0.000731576,0.000737726,0.000732431,0.000736774,0.00073059,0.000738541,0.00073597,0.000732949,0.000736487,0.000732018,0.000733584,0.000734985,0.000735218,0.000733929,0.000724422,0.000740545,0.000737198,0.000731345,0.00073509,0.000735078,0.000737751,0.000731232,0.000732981,0.000736066,0.000735383,0.000731625,0.000738023,0.000731029,0.000752902,0.000716785,0.00072596,0.000742884,0.000730434,0.000729163,0.000730525,0.000733899,0.000737841,0.000731712,0.000741845,0.000732664,0.000736599,0.000743728,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 60098657 </nhits>
+        <values> 1.10994,1.20045,1.14033,1.30672,1.24032,1.07427,1.02054,1.1693,1.05872,1.1804,1.12529,1.00488,0.958545,1.06862,1.01877,1.11511,1.10332,1.11011,1.1098,1.10178,1.12331,1.09516,1.12196,1.10156,1.1186,1.1132,1.10679,1.10517,1.11335,1.11223,1.10488,1.10385,1.11407,1.10645,1.11469,1.11043,1.10919,1.10283,1.12704,1.1191,1.0996,1.1036,1.12706,1.11394,1.10762,1.10933,1.1114,1.1092,1.11075,1.10744,1.11341,1.10368,1.11342,1.11737,1.09096,1.10992,1.10903,1.10997,1.11071,1.1127,1.09982,1.11115,1.10431,1.10772,1.1135,1.11178,1.10842,1.1098,1.11078,1.11241,1.10921,1.16565,1.07494,1.09542,1.12543,1.12039,1.1038,1.08058,1.11076,1.03191,1.03087,1.03296,1.03256,1.03126,1.02977,1.03405,1.03409,1.02978,1.02997,1.03389,1.02798,1.03588,1.02849,1.03526,1.02582,1.03783,1.03346,1.02985,1.03376,1.02899,1.03077,1.03206,1.03225,1.03145,1.0165,1.04186,1.03677,1.02593,1.03287,1.03231,1.03675,1.02666,1.02979,1.03373,1.03048,1.03031,1.03861,1.02497,1.06962,0.997596,1.01589,1.04813,1.02591,1.02488,1.02482,1.03327,1.03611,1.02798,1.04366,1.02802,1.03331,1.03848,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.000450225,0.000490934,0.000463941,0.000534608,0.000503377,0.00043904,0.000415021,0.000478032,0.000430799,0.000478557,0.00045661,0.000407442,0.000389946,0.000433038,0.000413263,0.000452441,0.000447398,0.000450278,0.000450178,0.000446647,0.000456126,0.000443871,0.000455433,0.000446614,0.00045397,0.000451395,0.00044913,0.000448378,0.000451549,0.000451107,0.00044828,0.000447461,0.000452127,0.000448608,0.000452454,0.000450741,0.000449414,0.000447231,0.000457504,0.000454056,0.000445917,0.000447528,0.000457541,0.00045218,0.000449105,0.000449887,0.000451107,0.00044993,0.000450547,0.000449084,0.000451807,0.000447692,0.000451642,0.000453499,0.000441985,0.000450366,0.000449695,0.000450244,0.000450514,0.000451516,0.000445751,0.000450724,0.000447909,0.000449256,0.000451766,0.000451033,0.000449551,0.000449945,0.000450756,0.000451321,0.000449762,0.000474093,0.000435696,0.000444232,0.000456492,0.00045446,0.000447778,0.000438605,0.000450049,0.000421832,0.000421431,0.000422236,0.000422099,0.000421565,0.000420952,0.000422713,0.000422654,0.000421031,0.000421109,0.000422571,0.000420293,0.000423386,0.000420419,0.000423219,0.000419429,0.000424171,0.000422614,0.000420854,0.00042245,0.000420788,0.000421272,0.000422002,0.000421783,0.000421821,0.000415735,0.000425814,0.000423737,0.000419486,0.000422233,0.000421898,0.000423695,0.000419821,0.000420988,0.000422544,0.000421175,0.000421306,0.000424355,0.000419214,0.000436043,0.000409089,0.000415725,0.00042805,0.000419765,0.000419068,0.000419052,0.000421774,0.000423534,0.000420238,0.000426457,0.000420383,0.000422532,0.000424298,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin> </histogram> </observable>
+  <observable>
+    <description> SmoothCutPT </description>
+    <histogram>
+      <smearing> 0 </smearing>
+      <edges> 8,12,20,40,80 </edges>
+      <bin>
+        <nhits> 0 </nhits>
+        <values> 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 130049959 </nhits>
+        <values> 8.64925,8.97791,8.74692,9.94583,9.67862,8.02251,7.81677,8.88729,8.43224,9.33739,9.09548,7.82193,7.62611,8.44416,8.22586,8.66391,8.63047,8.69929,8.60356,8.67539,8.60643,8.56138,8.72068,8.57637,8.72443,8.67305,8.62626,8.61695,8.67231,8.66128,8.62272,8.66358,8.63939,8.68056,8.6064,8.6362,8.67098,8.63589,8.68162,8.66169,8.63645,8.62446,8.7161,8.60223,8.67629,8.66298,8.60264,8.63587,8.66371,8.64164,8.66002,8.64804,8.65011,8.66271,8.61818,8.65771,8.63916,8.63674,8.6681,8.63796,8.63156,8.65492,8.62291,8.63604,8.66729,8.64162,8.65223,8.64664,8.6267,8.6642,8.6484,8.81877,8.53793,8.62208,8.71097,8.66441,8.6274,8.45649,8.61215,8.72228,8.71034,8.73424,8.72805,8.71648,8.7048,8.73976,8.74425,8.7008,8.7008,8.74402,8.68253,8.76244,8.70096,8.74268,8.67714,8.76546,8.75156,8.68844,8.7697,8.66658,8.71006,8.72563,8.75239,8.69153,8.65338,8.74032,8.73248,8.70249,8.72102,8.73578,8.74681,8.69405,8.68735,8.75545,8.77781,8.64137,8.75009,8.69134,8.83672,8.59136,8.6597,8.77839,8.69545,8.66487,8.69833,8.72762,8.75655,8.69155,8.77509,8.71083,8.74186,8.90462,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.00218544,0.00238525,0.00221497,0.00264393,0.00244578,0.00213099,0.00197934,0.00236201,0.00206491,0.00235879,0.00222165,0.00197627,0.00186761,0.00213292,0.00200928,0.0021861,0.00218464,0.00219917,0.00217293,0.00219851,0.00216422,0.00217199,0.00219652,0.00217139,0.00220002,0.0021899,0.0021812,0.00217783,0.00219089,0.00218918,0.00217725,0.00219034,0.00218214,0.0021951,0.00217229,0.00217909,0.00219625,0.00218271,0.00219221,0.00218702,0.00218409,0.00218167,0.0021957,0.00216856,0.00219529,0.00219078,0.00216828,0.00218118,0.00219006,0.00218474,0.00218649,0.00218449,0.00218605,0.0021855,0.00218654,0.00218978,0.00218098,0.00218211,0.0021904,0.00218153,0.00218364,0.00218652,0.00218035,0.00218269,0.002189,0.00218247,0.00218698,0.00218614,0.00217753,0.00218831,0.00218648,0.00222161,0.00216211,0.00218563,0.00219222,0.00218686,0.00218074,0.00213666,0.00218174,0.00219774,0.00219462,0.00220088,0.00219915,0.00219633,0.00219361,0.00220188,0.00220386,0.00219177,0.00219213,0.00220342,0.00218805,0.00220756,0.00219275,0.0022025,0.00218727,0.00220769,0.0022058,0.00218853,0.0022114,0.00218221,0.00219477,0.00219849,0.00220731,0.00218814,0.00218674,0.00219694,0.00219926,0.00219388,0.00219668,0.00220191,0.00220282,0.00219178,0.00218824,0.00220695,0.00221542,0.00217417,0.00220377,0.00219093,0.00221892,0.00217178,0.00218485,0.00220893,0.0021935,0.00218461,0.00219418,0.00219866,0.00220556,0.0021908,0.00220851,0.00219582,0.00220223,0.00224768,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 219913473 </nhits>
+        <values> 9.25101,9.83432,9.45658,10.7699,10.3436,8.79478,8.45792,9.63123,8.91407,9.89231,9.52366,8.37143,8.06717,8.95161,8.61867,9.26846,9.22864,9.3033,9.20326,9.27427,9.21289,9.15257,9.33104,9.17173,9.33277,9.27551,9.22734,9.22003,9.27313,9.26415,9.22201,9.26419,9.24193,9.28178,9.20891,9.2402,9.26891,9.23543,9.28866,9.26656,9.23465,9.22309,9.32626,9.21131,9.2738,9.26122,9.21483,9.23719,9.26594,9.24173,9.26407,9.24815,9.25278,9.26957,9.20691,9.26299,9.23767,9.23903,9.26953,9.24045,9.22984,9.25759,9.22044,9.23614,9.27132,9.24441,9.25294,9.24755,9.22871,9.26767,9.2482,9.43955,9.12761,9.2189,9.32024,9.27104,9.22654,9.04556,9.20961,9.31414,9.30077,9.32756,9.32064,9.30762,9.29608,9.3322,9.33693,9.29189,9.29173,9.33683,9.27215,9.35657,9.29097,9.3363,9.26779,9.35838,9.34207,9.28148,9.36281,9.25662,9.30133,9.31765,9.34434,9.28309,9.23634,9.33755,9.32787,9.29086,9.31288,9.32781,9.34146,9.28306,9.27901,9.34728,9.3708,9.23061,9.34459,9.28047,9.44368,9.16857,9.24232,9.37757,9.27993,9.25117,9.28639,9.31318,9.35077,9.28138,9.37513,9.30076,9.33696,9.50472,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.00143931,0.00156176,0.00148439,0.00169957,0.00160926,0.00139652,0.00132775,0.00151963,0.00138243,0.00152953,0.00146476,0.00130249,0.00125133,0.00138406,0.00132575,0.00144075,0.00143748,0.00144872,0.00143074,0.00144632,0.00142797,0.00142693,0.00144947,0.00142802,0.001451,0.00144131,0.00143742,0.00143586,0.00144178,0.00144135,0.00143481,0.00144195,0.00143749,0.00144506,0.00143146,0.00143745,0.00144246,0.00143752,0.00144366,0.00144026,0.00143845,0.00143602,0.00144825,0.00143232,0.00144337,0.00144113,0.00143306,0.00143692,0.00144189,0.00143812,0.00144099,0.00143921,0.0014394,0.00144115,0.00143532,0.00144278,0.00143583,0.00143724,0.00144236,0.00143716,0.00143709,0.00144019,0.00143519,0.00143709,0.00144218,0.00143807,0.00143968,0.00143886,0.00143505,0.0014418,0.00143883,0.00146364,0.00142341,0.00143624,0.00144708,0.00144113,0.00143597,0.00140784,0.00143351,0.00145285,0.0014506,0.00145509,0.00145389,0.00145179,0.0014502,0.00145549,0.0014565,0.00144926,0.0014493,0.00145642,0.00144635,0.00145941,0.00144942,0.00145609,0.00144627,0.00145907,0.00145729,0.00144769,0.00146118,0.00144321,0.00145083,0.00145342,0.00145835,0.00144723,0.00144313,0.00145434,0.00145461,0.0014497,0.00145227,0.00145527,0.00145665,0.0014485,0.00144714,0.00145828,0.00146356,0.00143814,0.00145702,0.00144818,0.0014687,0.00143405,0.00144296,0.00146112,0.001448,0.00144332,0.00144952,0.00145166,0.00145827,0.00144802,0.00146142,0.00145124,0.00145662,0.00148524,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 320525278 </nhits>
+        <values> 8.04681,8.89536,8.37579,9.54816,8.9799,7.97031,7.50579,8.55488,7.61134,8.46385,7.999,7.29282,6.89881,7.67057,7.24998,8.06545,8.02294,8.08924,8.00808,8.05764,8.02906,7.95357,8.12263,7.9758,8.12004,8.06647,8.02784,8.02508,8.06233,8.05865,8.02072,8.05308,8.04246,8.06781,8.01808,8.04299,8.05298,8.0303,8.08664,8.06529,8.02678,8.01974,8.1198,8.03089,8.0559,8.04818,8.03836,8.03576,8.05876,8.03663,8.06104,8.0407,8.05034,8.07037,7.98903,8.06018,8.03261,8.03884,8.06013,8.04094,8.02335,8.05343,8.01613,8.03263,8.06639,8.04411,8.04616,8.04296,8.03129,8.06245,8.0414,8.2282,7.92899,8.01229,8.11304,8.07182,8.0234,7.8693,8.00858,8.06931,8.05696,8.0817,8.07542,8.06319,8.05454,8.08407,8.08791,8.05116,8.05077,8.08806,8.03382,8.10518,8.04841,8.08928,8.03157,8.10517,8.08808,8.04664,8.10781,8.02307,8.05887,8.07193,8.09183,8.04578,7.99407,8.09748,8.08637,8.0449,8.06864,8.07969,8.09503,8.04055,8.0424,8.09428,8.11231,8.00337,8.09739,8.03861,8.19676,7.93137,7.99841,8.131,8.03109,8.01236,8.04125,8.05895,8.10112,8.04092,8.12994,8.05558,8.09178,8.22434,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.000953167,0.0010694,0.00100666,0.00113349,0.00106368,0.000958048,0.000902184,0.00101537,0.000906145,0.000991316,0.000940176,0.000863875,0.000821488,0.000898378,0.000852261,0.000954859,0.000951015,0.000959319,0.000947564,0.00095641,0.00094796,0.000942835,0.000961634,0.000944645,0.000961982,0.000954187,0.000952209,0.000951715,0.000954212,0.000954429,0.000950392,0.000954096,0.00095253,0.000956217,0.000949015,0.000953238,0.000953042,0.000951679,0.000956786,0.000954435,0.000951855,0.00095039,0.000960703,0.000951786,0.000953972,0.000952927,0.000953402,0.000951726,0.000954727,0.000951943,0.000954877,0.000952859,0.000953358,0.000955699,0.000947118,0.000955403,0.000950959,0.00095208,0.000954848,0.000952146,0.000951131,0.000953919,0.000949683,0.000951457,0.00095545,0.000952755,0.000953107,0.000952618,0.000951063,0.000955094,0.000952242,0.000971355,0.000941456,0.000950648,0.000958987,0.000955452,0.000950757,0.000933345,0.000947319,0.000964345,0.000962745,0.000965949,0.000965125,0.000963563,0.000962696,0.000965993,0.00096653,0.000962213,0.000962137,0.000966572,0.000960075,0.000968663,0.000961974,0.000966596,0.000960305,0.000968147,0.000966481,0.000961762,0.000969401,0.000958405,0.000963125,0.000964651,0.000967393,0.000961162,0.000956393,0.000966697,0.000966231,0.000961689,0.000964054,0.000965688,0.000967156,0.000961203,0.000961015,0.000967457,0.000970553,0.000955502,0.000967233,0.000961145,0.000976285,0.000950753,0.000956792,0.000970479,0.000959696,0.000957531,0.000961523,0.000961941,0.000968054,0.000961062,0.000971168,0.000963031,0.000967429,0.000984771,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 174668209 </nhits>
+        <values> 2.75592,3.20689,2.94868,3.33542,3.06347,2.88468,2.65282,3.0001,2.5526,2.82417,2.61369,2.5056,2.321,2.56753,2.37644,2.7641,2.74544,2.76816,2.74475,2.75418,2.75879,2.72096,2.78437,2.73136,2.78125,2.76136,2.75069,2.7512,2.7593,2.76037,2.74612,2.75378,2.75735,2.75899,2.75171,2.75751,2.75319,2.74797,2.77509,2.76601,2.74469,2.7451,2.78512,2.76141,2.75276,2.75213,2.76623,2.75257,2.75955,2.7513,2.76233,2.75059,2.7589,2.76819,2.72516,2.7613,2.75032,2.75469,2.75879,2.75637,2.74428,2.75871,2.743,2.75042,2.76376,2.75693,2.75433,2.75476,2.75301,2.76178,2.75265,2.83228,2.70703,2.73978,2.78057,2.7691,2.74683,2.69584,2.74245,2.73288,2.72841,2.73738,2.73516,2.7306,2.72838,2.73738,2.73859,2.72732,2.72713,2.73869,2.72148,2.74439,2.72523,2.74021,2.72131,2.74381,2.73616,2.72839,2.74397,2.71916,2.73004,2.7332,2.73844,2.72684,2.70324,2.74688,2.74209,2.72168,2.73298,2.73547,2.74277,2.7221,2.72555,2.73946,2.74332,2.715,2.74366,2.72133,2.78646,2.67843,2.70383,2.75801,2.71561,2.71268,2.72109,2.72494,2.74356,2.72334,2.75775,2.72694,2.74171,2.77785,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.00043154,0.000507252,0.000467826,0.000521167,0.000479711,0.000456222,0.000420898,0.000468688,0.000401988,0.000437654,0.000407081,0.000392339,0.000365555,0.000397866,0.000370156,0.000432657,0.000430117,0.000434031,0.000429273,0.000432138,0.000430612,0.000426138,0.000435959,0.000427484,0.000435734,0.000432041,0.000431071,0.000431139,0.000431832,0.000432154,0.000430193,0.000431425,0.000431621,0.000432382,0.000430402,0.000431971,0.000430809,0.00043061,0.000433808,0.000432703,0.00043027,0.000430016,0.000435673,0.000432569,0.000430955,0.00043069,0.000433931,0.000430917,0.000432214,0.000430834,0.000432522,0.000430974,0.000431863,0.000433288,0.000427231,0.000432282,0.000430801,0.000431292,0.000432035,0.000431327,0.00043044,0.00043198,0.000429513,0.000430675,0.000432762,0.000431598,0.000431366,0.000431403,0.000430979,0.00043246,0.000430964,0.000441716,0.000425142,0.000429873,0.000434535,0.000433275,0.00043036,0.000422896,0.000428453,0.000435828,0.000435073,0.000436585,0.000436208,0.000435446,0.000435155,0.0004365,0.000436715,0.000434962,0.000434907,0.000436757,0.000433955,0.000437719,0.000434675,0.000436924,0.000434145,0.000437402,0.000436317,0.000435151,0.000437926,0.000433329,0.000435447,0.000435815,0.000436928,0.000434646,0.000431591,0.000437551,0.000437156,0.000434219,0.000435753,0.000436286,0.000437225,0.000434296,0.000434501,0.000437039,0.000438023,0.00043249,0.000437258,0.000434271,0.000442324,0.000428888,0.000431874,0.000439006,0.000433086,0.0004326,0.000434263,0.000434074,0.000437511,0.000434338,0.000439492,0.000435089,0.000437448,0.000444089,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin>
+      <bin>
+        <nhits> 84780171 </nhits>
+        <values> 0.452903,0.55515,0.502836,0.552702,0.500151,0.502676,0.455377,0.500413,0.413815,0.447467,0.408561,0.41397,0.378285,0.408976,0.373457,0.454516,0.450834,0.454265,0.451658,0.451545,0.455126,0.447118,0.457605,0.449221,0.456694,0.453383,0.452437,0.452658,0.453078,0.453853,0.450804,0.450962,0.454215,0.452156,0.453917,0.453619,0.451696,0.450819,0.457904,0.455884,0.449531,0.450818,0.458515,0.456296,0.450967,0.451296,0.457684,0.452309,0.45354,0.451952,0.454214,0.450745,0.4541,0.455791,0.445539,0.453642,0.452138,0.453064,0.45293,0.453827,0.449727,0.453499,0.450144,0.451854,0.454471,0.453495,0.452383,0.453127,0.452905,0.453877,0.452169,0.470557,0.441864,0.44974,0.455812,0.456072,0.451344,0.443468,0.450756,0.436171,0.435424,0.43692,0.436567,0.435775,0.43559,0.436751,0.43696,0.435402,0.435391,0.436956,0.434539,0.437816,0.434759,0.43753,0.434606,0.437631,0.436014,0.436158,0.437648,0.434286,0.436039,0.435932,0.436574,0.435658,0.430747,0.439283,0.438676,0.433464,0.436275,0.436287,0.437996,0.43424,0.435282,0.436916,0.436754,0.434569,0.438256,0.433998,0.447515,0.425594,0.430453,0.441171,0.432673,0.432923,0.433833,0.434207,0.437783,0.434718,0.441016,0.434942,0.4378,0.441024,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </values>
+        <errors> 0.000127322,0.000157846,0.000142598,0.000156145,0.000140681,0.000142829,0.000129088,0.00014126,0.000116382,0.000125058,0.000114068,0.000116329,0.000106367,0.000114241,0.000104234,0.000127728,0.000126807,0.000127812,0.000126878,0.000127134,0.000127645,0.000125738,0.000128619,0.000126269,0.000128412,0.00012753,0.000127127,0.000127239,0.000127384,0.000127564,0.000126792,0.000126975,0.000127565,0.000127274,0.000127395,0.000127488,0.000127046,0.000126924,0.000128301,0.000128008,0.000126559,0.000126826,0.000128667,0.000128109,0.00012688,0.000126862,0.000128705,0.000127104,0.00012756,0.000127073,0.000127668,0.000126864,0.00012758,0.000127981,0.000125667,0.000127398,0.000127248,0.000127462,0.000127235,0.000127443,0.000126826,0.000127488,0.000126562,0.000127052,0.000127734,0.000127414,0.000127246,0.00012743,0.00012729,0.000127563,0.000127135,0.000131313,0.00012492,0.000126776,0.000128055,0.000128023,0.000127023,0.000125023,0.000126523,0.000129333,0.000129116,0.000129551,0.000129448,0.000129217,0.000129175,0.00012949,0.00012956,0.000129112,0.000129124,0.000129545,0.000128868,0.000129803,0.000128892,0.000129759,0.000128944,0.000129692,0.000129388,0.000129233,0.000129931,0.000128626,0.000129359,0.000129202,0.000129242,0.000129396,0.000128017,0.000130018,0.000130023,0.000128588,0.000129338,0.000129208,0.000129743,0.000128904,0.00012902,0.000129589,0.000129584,0.000128884,0.000129678,0.000128967,0.00013165,0.000127066,0.000128025,0.000130395,0.000128495,0.000128431,0.00012883,0.000128339,0.000129785,0.000128929,0.000130573,0.000129091,0.000129957,0.000130661,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 </errors> </bin> </histogram> </observable>
+</StripperMeasurement>

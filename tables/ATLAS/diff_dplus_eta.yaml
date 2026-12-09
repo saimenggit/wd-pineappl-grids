@@ -1,0 +1,69 @@
+dependent_variables:
+- header: {name: INT(DSIG/DLEP_ABS_ETA), units: pb}
+  qualifiers:
+  - {name: LUMINOSITY, units: 'fb$^{-1}$', value: 139}
+  - {name: SQRT(S), units: GeV, value: 13000}
+  values:
+  - errors:
+    - {label: stat, symerror: 0.13}
+    - asymerror: {minus: -0.64, plus: 0.67}
+      label: syst
+    value: 12.27
+  - errors:
+    - {label: stat, symerror: 0.12}
+    - asymerror: {minus: -0.61, plus: 0.63}
+      label: syst
+    value: 11.57
+  - errors:
+    - {label: stat, symerror: 0.12}
+    - asymerror: {minus: -0.59, plus: 0.64}
+      label: syst
+    value: 10.41
+  - errors:
+    - {label: stat, symerror: 0.11}
+    - asymerror: {minus: -0.43, plus: 0.45}
+      label: syst
+    value: 9.09
+  - errors:
+    - {label: stat, symerror: 0.11}
+    - asymerror: {minus: -0.37, plus: 0.39}
+      label: syst
+    value: 6.85
+- header: {name: 1/SIG INT(DSIG/DD_PT)}
+  qualifiers:
+  - {name: LUMINOSITY, units: 'fb$^{-1}$', value: 139}
+  - {name: SQRT(S), units: GeV, value: 13000}
+  values:
+  - errors:
+    - {label: stat, symerror: 0.0023}
+    - asymerror: {minus: -0.0036, plus: 0.0036}
+      label: syst
+    value: 0.2446
+  - errors:
+    - {label: stat, symerror: 0.0022}
+    - asymerror: {minus: -0.004, plus: 0.004}
+      label: syst
+    value: 0.2305
+  - errors:
+    - {label: stat, symerror: 0.0022}
+    - asymerror: {minus: -0.0041, plus: 0.0042}
+      label: syst
+    value: 0.2075
+  - errors:
+    - {label: stat, symerror: 0.002}
+    - asymerror: {minus: -0.0041, plus: 0.0041}
+      label: syst
+    value: 0.181
+  - errors:
+    - {label: stat, symerror: 0.002}
+    - asymerror: {minus: -0.0036, plus: 0.0037}
+      label: syst
+    value: 0.1365
+independent_variables:
+- header: {name: LEP_ABS_ETA}
+  values:
+  - {high: 0.5, low: 0.0}
+  - {high: 1.0, low: 0.5}
+  - {high: 1.5, low: 1.0}
+  - {high: 2.0, low: 1.5}
+  - {high: 2.5, low: 2.0}
