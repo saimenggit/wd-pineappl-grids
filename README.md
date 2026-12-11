@@ -1,7 +1,7 @@
 # W + D(*) grids at NNLO: demo, tables and analysis scripts
 
 Scripts and tables for the paper "Simultaneous PDF and Fragmentation Function Grids at NNLO in QCD"
-(arXiv:XXXX.XXXXX). The paper presents PineAPPL grids for pp -> W(-> l nu) + D(*) at 13 TeV for the
+(arXiv:2612.16575). The paper presents PineAPPL grids for pp -> W(-> l nu) + D(*) at 13 TeV for the
 ATLAS measurement arXiv:2302.00336, computed with STRIPPER.
 The grids are on Zenodo: https://doi.org/10.5281/zenodo.24684837
 
